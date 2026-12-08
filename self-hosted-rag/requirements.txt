@@ -1,0 +1,11 @@
+# Document Loading
+pypdf
+python-docx
+# recursive chunking
+langchain-text-splitters
+# Embeddings
+FlagEmbedding
+# vector db
+qdrant-client
+# Local LLM
+ollama
