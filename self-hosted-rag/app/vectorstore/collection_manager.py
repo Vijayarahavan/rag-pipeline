@@ -7,20 +7,20 @@ from qdrant_client.models import (
 
 from app.vectorstore.qdrant_client import (
     client,
-    COLLECTION_NAME
+    COLLECTION_NAME_INGESTION
 )
 
 
 def create_collection():
 
     # Check whether collection already exists
-    if client.collection_exists(COLLECTION_NAME):
-        print(f"Collection '{COLLECTION_NAME}' already exists.")
+    if client.collection_exists(COLLECTION_NAME_INGESTION):
+        print(f"Collection '{COLLECTION_NAME_INGESTION}' already exists.")
         return
 
     # Create collection
     client.create_collection(
-        collection_name=COLLECTION_NAME,
+        collection_name=COLLECTION_NAME_INGESTION,
 
         # Dense vector configuration
         vectors_config={
@@ -36,8 +36,5 @@ def create_collection():
         }
     )
 
-    print(f"Collection '{COLLECTION_NAME}' created successfully.")
+    print(f"Collection '{COLLECTION_NAME_INGESTION}' created successfully.")
 
-
-if __name__ == "__main__":
-    create_collection()

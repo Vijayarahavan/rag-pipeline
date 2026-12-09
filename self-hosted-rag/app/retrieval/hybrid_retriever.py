@@ -1,4 +1,4 @@
-
+from pathlib import Path
 from FlagEmbedding import BGEM3FlagModel
 
 from qdrant_client.models import (
@@ -8,18 +8,21 @@ from qdrant_client.models import (
     Fusion
 )
 
-from app.vectorstore.qdrant_client import (client,COLLECTION_NAME)
+from app.vectorstore.qdrant_client import (client,COLLECTION_NAME_RETRIEVAL)
 
-# Step 1: Load BGE-M3 model
+
+BASE_DIR = Path(__file__).resolve().parents[2]
+MODEL_PATH = BASE_DIR / "models" / "bge-m3"
+
+# Load BGE-M3 model
 model = BGEM3FlagModel(
-    r"C:\Users\Admin\Documents\vw_projects\AI_ML\RAG\rag_dev\self-hosted-rag\models\bge-m3",
+    str(MODEL_PATH),
     use_fp16=False
 )
 
-
 def hybrid_search(question, top_k=5):
 
-    # Step 2: Generate query embeddings
+    # Generate query embeddings
     output = model.encode(
         [question],
         return_dense=True,
@@ -31,7 +34,7 @@ def hybrid_search(question, top_k=5):
 
     sparse_embedding = output["lexical_weights"][0]
 
-    # Step 3: Convert sparse embedding to Qdrant format
+    # Convert sparse embedding to Qdrant format
     sparse_vector = SparseVector(
         indices=[
             int(token_id)
@@ -43,9 +46,9 @@ def hybrid_search(question, top_k=5):
         ]
     )
 
-    # Step 4: Perform hybrid search with RRF
+    # Perform hybrid search with RRF
     results = client.query_points(
-        collection_name=COLLECTION_NAME,
+        collection_name=COLLECTION_NAME_RETRIEVAL,
 
         prefetch=[
             # Dense vector search
@@ -72,7 +75,7 @@ def hybrid_search(question, top_k=5):
         with_payload=True
     )
 
-    # Step 5: Extract retrieved text chunks
+    # Extract retrieved text chunks
     retrieved_chunks = []
 
     for point in results.points:
@@ -90,22 +93,4 @@ def hybrid_search(question, top_k=5):
 
 
 
-# for testing porpose:
 
-# # Step 6: Test hybrid retrieval
-# if __name__ == "__main__":
-
-#     question = "What is the company leave policy?"
-
-#     results = hybrid_search(question)
-
-#     print("\nUser Question:", question)
-#     print("\nRetrieved Results:")
-
-#     for index, result in enumerate(results, start=1):
-
-#         print(f"\nResult {index}")
-#         print("Source:", result["source"])
-#         print("Chunk:", result["chunk_index"])
-#         print("Score:", result["score"])
-#         print("Text:", result["text"])

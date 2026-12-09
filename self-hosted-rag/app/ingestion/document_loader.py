@@ -57,11 +57,4 @@ def load_document(file_path):
 
 
 
-# testing porpose:
-# file_path = "data/documents/employee_policy.pdf"
-# try:
-#     extracted_text = load_document(file_path)
-# except ValueError as e:
-#     print(e)
-# print("Extracted Document Text:")
-# print(extracted_text)
+

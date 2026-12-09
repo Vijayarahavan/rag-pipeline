@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from app.ingestion.document_loader import load_document
 from app.ingestion.text_cleaner import clean_text
@@ -5,16 +6,22 @@ from app.ingestion.recursive_chunking import chunk_and_generate_embeddings
 from app.embeddings.bge_m3_embedding import generate_embeddings
 from app.vectorstore.vector_storage import store_embeddings
 from app.vectorstore.collection_manager import create_collection
+from dotenv import load_dotenv
+
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parents[1]
+
+load_dotenv(BASE_DIR / ".env")
+
 # Input PDF file
-file_path = Path(
-    r"C:\Users\Admin\Documents\vw_projects\AI_ML\RAG\rag_dev\self-hosted-rag\data\documents\file_handling.pdf"
-)
+file_path = BASE_DIR / "data" / "documents" / os.getenv("PDF_FILE")
+
 # Chunks file
-chunks_file = r"C:\Users\Admin\Documents\vw_projects\AI_ML\RAG\rag_dev\self-hosted-rag\data\processed\chunks\file_handling_chunks.txt"
+chunks_file = BASE_DIR / "data" / "processed" / "chunks" / os.getenv("CHUNKS_FILE")
 
 def process_document():
 
-    
     try:
         # Step 1: Extract text from document
         extracted_text = load_document(file_path)

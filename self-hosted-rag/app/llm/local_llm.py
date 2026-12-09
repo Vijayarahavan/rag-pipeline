@@ -1,8 +1,12 @@
 import ollama
+import os
+from dotenv import load_dotenv
+from pathlib import Path
+BASE_DIR = Path(__file__).resolve().parents[1]
 
+load_dotenv(BASE_DIR / ".env")
 
-MODEL_NAME = "llama3.2:1b"
-
+MODEL_NAME = os.getenv("LLM_MODEL")
 
 def generate_response(question, context):
 

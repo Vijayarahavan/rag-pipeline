@@ -3,7 +3,7 @@ from uuid import uuid5, NAMESPACE_DNS
 
 from qdrant_client.models import (PointStruct,SparseVector)
 
-from app.vectorstore.qdrant_client import (client,COLLECTION_NAME)
+from app.vectorstore.qdrant_client import (client,COLLECTION_NAME_INGESTION)
 
 
 def store_embeddings(chunks,dense_embeddings,sparse_embeddings,source_file):
@@ -61,7 +61,7 @@ def store_embeddings(chunks,dense_embeddings,sparse_embeddings,source_file):
 
     # Store points in Qdrant
     client.upsert(
-        collection_name=COLLECTION_NAME,
+        collection_name=COLLECTION_NAME_INGESTION,
         points=points
     )
 
@@ -70,6 +70,4 @@ def store_embeddings(chunks,dense_embeddings,sparse_embeddings,source_file):
 
 
 
-# testing the code.
-# if __name__ == "__main__":
-#     print("Vector storage module is ready.")
+

@@ -9,3 +9,5 @@ FlagEmbedding
 qdrant-client
 # Local LLM
 ollama
+# env
+python-dotenv

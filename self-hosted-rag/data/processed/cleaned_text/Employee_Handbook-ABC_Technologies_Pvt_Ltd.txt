@@ -1,0 +1,2422 @@
+CORPORATE GOVERNANCE & HUMAN RESOURCES MANUAL
+EMPLOYEE HANDBOOK
+ABC Technologies Pvt. Ltd. • Chennai, Tamil Nadu, India
+Document ID: ABC-HR-HB-2026-V4.0 • Effective Date: January 1, 2026 • Workforce Scope: ~250 Employees
+Illustrative Sample Notice: ABC Technologies Pvt. Ltd. is a fictional Information Technology and Software
+Development company created for documentation, training, and Retrieval-Augmented Generation (RAG)
+evaluation purposes. All policies, email addresses, employee identifiers, financial figures, and dates contained
+in this 51-page handbook are illustrative and internally consistent across all 50 chapters.
+Corporate Profile & Quick Reference
+Attribute Official Company Specification
+Registered Entity ABC Technologies Pvt. Ltd. (CIN: U72900TN2016PTC108492)
+Headquarters Plot 42, Phase II, Taramani IT Park, OMR, Chennai - 600113, Tamil Nadu,
+India
+Core Industry Information Technology, Enterprise Software Development, and Cloud
+Engineering
+Departments (8) Human Resources, Software Development, Testing, IT Support, Finance,
+Sales, Marketing, Operations
+Standard Schedule Monday to Friday • 9:00 AM to 6:00 PM IST (Core Window: 10:30 AM – 4:30
+PM)
+Primary Contacts HR Desk: hr-helpdesk@abctech-chennai.example • IT Support: it-
+servicedesk@abctech-chennai.example
+Master Table of Contents (50 Policy Chapters)
+Ch. Policy Chapter Title Pg Ch. Policy Chapter Title Pg
+01 Company Introduction and History 2 26 Internal Job Transfer Policy 27
+02 Company Vision, Mission, and Values 3 27 Employee Resignation Policy 28
+03 Organizational Structure 4 28 Notice Period and Exit Formalities 29
+04 Employee Roles and Responsibilities 5 29 Final Settlement and Clearance Process 30
+05 Recruitment and Selection Policy 6 30 IT Asset Management Policy 31
+06 Employee Onboarding Process 7 31 Laptop and Mobile Device Usage 32
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 1 of 61
+Ch. Policy Chapter Title Pg Ch. Policy Chapter Title Pg
+07 Employment Types and Classifications 8 32 Internet and Email Usage Policy 33
+08 Probation and Confirmation Policy 9 33 Password and Authentication Security 34
+09 Working Hours and Office Timings 10 34 Information Security Policy 35
+10 Attendance and Punctuality Policy 11 35 Data Privacy and Confidentiality 36
+11 Leave Entitlements 12 36 Data Classification and Handling 37
+12 Leave Application and Approval Process 13 37 Software Development Standards 38
+13 Work From Home Policy 14 38 Git and Version Control Guidelines 39
+14 Overtime and Compensatory Off Policy 15 39 Software Testing and Quality Assurance 40
+15 Employee Code of Conduct 16 40 Project Management Guidelines 41
+16 Workplace Ethics and Professional
+Behaviour
+17 41 Customer Support and Communication 42
+17 Anti-Harassment and Anti-Discrimination
+Policy
+18 42 Database Management and Access
+Control
+43
+18 Equal Employment Opportunity 19 43 API Development and Integration
+Standards
+44
+19 Employee Grievance Handling Process 20 44 Artificial Intelligence Usage Policy 45
+20 Performance Management and
+Appraisal
+21 45 RAG-Based Company Knowledge
+Management
+46
+21 Salary Structure and Payroll Processing 22 46 IT Support and Incident Management 47
+22 Employee Benefits and Allowances 23 47 Business Continuity and Disaster
+Recovery
+48
+23 Travel and Expense Reimbursement 24 48 Workplace Health and Safety 49
+24 Training and Development Programs 25 49 Office Facilities and Visitor Management 50
+25 Career Growth and Promotion Policy 26 50 Policy Exceptions, Review, and
+Document Control
+51
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 01 • Policy Code: ABC-POL-001
+Chapter 1: Company Introduction and History
+Owner: Operations & Executive Leadership • Effective: January 1, 2026 • Contact: corp-comms@abctech-
+chennai.example
+1.1 Purpose and Scope
+This chapter introduces the corporate origins, operational footprint, and growth milestones of ABC
+Technologies Pvt. Ltd. (a fictional sample company whose policies in this handbook are illustrative). It
+applies to all approximately 250 employees across our eight functional departments based at our
+headquarters in Chennai, Tamil Nadu, India.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 2 of 61
+1.2 Corporate Background and Evolution
+Founded on March 14, 2016, in Guindy, Chennai, by three software architects—Aravind Subramanian
+(CEO), Meenakshi Sundaram (CTO), and Karthik Narayanan (COO)—ABC Technologies began with 14
+engineers building custom enterprise resource planning (ERP) modules for manufacturing clients across
+South India. In August 2019, following rapid growth in cloud migration and SaaS delivery, the company
+relocated its headquarters to a 28,000-square-foot facility at Plot 42, Phase II, Taramani IT Park, Old
+Mahabalipuram Road (OMR), Chennai - 600113.
+By 2026, ABC Technologies expanded to 250 full-time professionals serving 65 enterprise customers
+across India, Singapore, Europe, and North America. Our core offerings include cloud-native SaaS
+applications, enterprise API integrations, automated quality engineering, and Retrieval-Augmented
+Generation (RAG) knowledge platforms.
+Year / Date Milestone Event Operational Impact & Headcount
+Mar 14, 2016 Company Incorporation in
+Chennai
+Incorporated as ABC Technologies Pvt. Ltd. with 14
+founding staff in Guindy.
+Aug 19, 2019 HQ Relocation to Taramani IT
+Park
+Moved to 3rd & 4th Floors, Plot 42, OMR, Chennai;
+workforce reached 85 employees.
+Nov 10, 2021 ISO/IEC 27001:2013 Certification Established formal Information Security Management
+System (ISMS) across all units.
+Jun 01, 2024 AI & Knowledge Engineering
+Practice
+Launched internal RAG knowledge portal (ABC-Nexus)
+and client AI integration services.
+Jan 01, 2026 250-Employee Milestone & V4
+Handbook
+Consolidated 8 departments under standardized
+corporate governance in Chennai.
+1.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Every employee must accurately represent ABC Technologies' corporate
+profile, history, and fictional illustrative status when participating in internal onboarding, client
+introductions, or knowledge testing.
+Manager Responsibilities: Department Heads must brief new joiners during Week 1 on how their unit
+contributes to the company's service delivery model (cross-reference Chapter 6: Employee
+Onboarding Process).
+Workflow & Approvals: Any external press release, case study, or public company description must
+be submitted via email to corp-comms@abctech-chennai.example at least 5 business days prior
+to publication and approved in writing by the Head of Marketing and the COO.
+Rules & Restrictions: Employees are strictly prohibited from publishing unverified revenue numbers,
+unauthorized client names, or altered founding dates on social media or public repositories.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 3 of 61
+1.4 Practical Example & FAQ
+Practical Example: A Sales Executive preparing a pitch deck for a prospective logistics client in
+Bengaluru needs a company overview slide. Instead of drafting custom history text, the executive
+downloads the verified corporate profile sheet from ABC-Nexus > Corporate-Kit-2026 and routes
+the final deck to corp-comms@abctech-chennai.example for 48-hour brand sign-off.
+FAQ — Does ABC Technologies operate branch offices outside Chennai? Currently, all 250
+employees are administratively mapped to the Chennai headquarters at Taramani IT Park, though
+approved client-site deployments and remote work arrangements are governed under Chapter 13 (Work
+From Home Policy) and Chapter 23 (Travel and Expense Reimbursement).
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 02 • Policy Code: ABC-POL-002
+Chapter 2: Company Vision, Mission, and Values
+Owner: Executive Leadership & HR • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-
+chennai.example
+2.1 Purpose and Scope
+This policy defines the foundational vision, mission, and five core values that guide strategic decisions,
+engineering craftsmanship, and workplace conduct at ABC Technologies Pvt. Ltd. It applies uniformly to
+all 250 employees, interns, and leadership across all eight departments.
+2.2 Vision, Mission, and Core Values Framework
+Corporate Vision: To be South India's most trusted engineering partner for resilient, secure, and
+intelligent enterprise software systems.
+Corporate Mission: To empower organizations worldwide with high-craft software products, transparent
+delivery practices, and human-centric technology built from our engineering hub in Chennai.
+Core Value Behavioral Definition Observable Workplace Practice
+1. Engineering Rigor We prioritize clean architecture, automated
+testing, and reproducible quality over shortcuts.
+Mandatory peer code reviews and
+85% unit test coverage before
+production release.
+2. Radical
+Transparency
+We communicate risks, timelines, and
+decisions honestly with colleagues and clients.
+Logging project blockers within 24
+hours in Jira and sharing accurate
+sprint metrics.
+3. Customer
+Empathy
+We measure success by tangible business
+outcomes achieved by end users.
+Conducting bi-weekly user feedback
+reviews during sprint retrospectives.
+4. Inclusive Respect We value diverse perspectives regardless of
+background, role, or tenure.
+Zero tolerance for bias; active
+participation in cross-departmental
+design critiques.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 4 of 61
+Core Value Behavioral Definition Observable Workplace Practice
+5. Continuous
+Learning
+We invest in upskilling and share knowledge
+systematically across teams.
+Contributing verified documentation
+to ABC-Nexus and completing 40
+training hours/year.
+2.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Demonstrate all five core values in daily collaboration, client
+communication, and peer evaluations (cross-reference Chapter 20: Performance Management and
+Appraisal).
+Manager Responsibilities: Evaluate value alignment during mid-year and annual appraisals,
+nominate deserving staff for quarterly Value Champion awards, and address value-misaligned behavior
+immediately.
+Workflow (Quarterly Value Champion Nomination): Any employee may nominate a peer via the
+HRIS portal between the 1st and 10th of the last month of each quarter. A cross-functional panel led by
+the HR Manager reviews nominations by the 20th and announces five winners (one per value), each
+receiving a certificate and INR 5,000 recognition voucher.
+Rules & Restrictions: Achieving delivery targets by bypassing security controls, falsifying test results,
+or mistreating teammates violates our core values and disqualifies an employee from promotion or
+bonus consideration.
+2.4 Practical Example & FAQ
+Practical Example: A Senior QA Engineer discovers a critical memory leak 4 hours before a scheduled
+Friday release. Upholding Engineering Rigor and Radical Transparency, she blocks the release pipeline,
+logs a Severity-1 defect, and notifies the Project Manager immediately rather than allowing a defective
+build into production.
+FAQ — How do core values affect annual appraisal ratings? Core values carry a 20% weightage in
+the annual performance scorecard, alongside 70% role-specific KPIs and 10% learning compliance.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 03 • Policy Code: ABC-POL-003
+Chapter 3: Organizational Structure
+Owner: Human Resources & COO • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-
+chennai.example
+3.1 Purpose and Scope
+This chapter outlines the departmental hierarchy, reporting lines, and headcount distribution across ABC
+Technologies Pvt. Ltd. It applies to all 250 employees in Chennai and establishes clear authority
+boundaries for approvals and escalations.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 5 of 61
+3.2 Departmental Breakdown & Reporting Hierarchy
+ABC Technologies operates through a functional matrix structure headed by the Chief Executive Officer
+(Aravind Subramanian), supported by the Chief Technology Officer (Meenakshi Sundaram) and Chief
+Operating Officer (Karthik Narayanan). Our approximately 250 employees are organized into eight
+official departments:
+Department Name Headcount Department Head &Reporting Primary Functional Mandate
+Software Development 110 VP Engineering → CTO Full-stack, cloud, API, and AI/RAG
+product engineering.
+Testing (QA) 40 Director of QA → CTO Manual, automation, performance,
+and security testing.
+IT Support 18 IT Infrastructure Manager →
+CTO
+Helpdesk, endpoint management,
+network, and cloud ops.
+Operations 24 Head of Operations → COO PMO, customer support, facilities,
+and vendor governance.
+Human Resources 12 Head of HR → COO Talent acquisition, payroll, L&D,
+compliance, and employee relations.
+Finance 12 Financial Controller → COO Accounting, billing, taxation,
+statutory audits, and
+reimbursements.
+Sales 20 VP of Sales → CEO Enterprise account acquisition,
+proposals, and client renewals.
+Marketing 14 Head of Marketing → CEO Brand strategy, product marketing,
+events, and corporate comms.
+3.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Maintain an up-to-date reporting manager record in the HRIS directory
+and follow established departmental escalation paths before contacting executive leadership.
+Manager Responsibilities: Maintain a span of control between 6 and 12 direct reports per Team
+Lead/Engineering Manager and update organizational charts within 3 working days of any team
+restructuring.
+Workflow (Org Chart & Reporting Line Change): When a project realignment requires changing a
+reporting manager, the Department Head submits an Org Change Request in HRIS. HR verifies grade
+alignment within 2 working days, and the COO approves structural changes affecting more than 5
+employees.
+Rules & Restrictions: No employee may report directly to a spouse, partner, or immediate family
+member. Dual-reporting in matrix projects must clearly designate one primary Administrative Manager
+(for leave/appraisal) and one Technical Lead.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 6 of 61
+3.4 Practical Example & FAQ
+Practical Example: A QA Engineer assigned to the FinCloud project works daily with a Software
+Development Project Manager but remains administratively part of the Testing department. Her leave
+requests and annual appraisal are approved by her QA Manager, while sprint task priorities are set by the
+Project Manager.
+FAQ — Where can employees view the live organizational directory? The searchable org chart with
+seat numbers, extensions, and reporting chains is hosted on the intranet portal at intranet.abctech-
+chennai.example/org-chart.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 04 • Policy Code: ABC-POL-004
+Chapter 4: Employee Roles and Responsibilities
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+4.1 Purpose and Scope
+This policy establishes the career grade architecture, core job responsibilities, and accountability
+standards across all career levels at ABC Technologies Pvt. Ltd. It applies to all full-time employees,
+trainees, and managers across all eight departments.
+4.2 Career Band and Grade Structure
+Every position at ABC Technologies is mapped to a standardized 6-level Career Band framework (L1
+through L6). Detailed Role Description Documents (RDDs) are stored in the HRIS repository and
+attached to every employee's appointment letter.
+Band Representative Titles Exp. Range Core Accountability & Decision Authority
+L1 Graduate Trainee / Junior
+Analyst
+0 – 1 Year Executes well-defined tasks under close
+mentorship; completes training modules.
+L2 Software Engineer / QA
+Analyst / HR Exec
+1 – 3 Years Independently delivers modules, writes unit
+tests, and resolves routine tickets.
+L3 Senior Engineer / Senior
+Specialist
+3 – 6 Years Owns end-to-end feature design, mentors L1/L2
+peers, and conducts code reviews.
+L4 Tech Lead / Team Lead /
+Principal QA
+6 – 9 Years Leads 6–10 member squads, enforces
+engineering standards, and manages sprint
+delivery.
+L5 Engineering Manager /
+Dept Manager
+9 – 14 Years Owns departmental KPIs, budgets, hiring plans,
+and formal performance appraisals.
+L6 Director / VP / C-Suite
+Executive
+14+ Years Sets multi-year business strategy, enterprise
+architecture, and corporate governance.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 7 of 61
+4.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Fulfill all duties specified in the assigned Role Description Document,
+update task progress daily in Jira/HRIS, safeguard company assets, and comply with all 50 chapters of
+this handbook.
+Manager Responsibilities: Provide clear quarterly OKRs (Objectives and Key Results) within the first
+10 working days of each quarter, conduct bi-weekly 1-on-1 check-ins, and avoid assigning tasks
+outside an employee's grade without formal acting-role approval.
+Workflow (Role Description Revision): If business needs shift an employee's core duties by more
+than 30%, the Manager submits a Role Re-scoping Form to HR. HR reviews grade parity within 5
+working days and issues a formal Role Addendum signed by both parties.
+Rules & Restrictions: Employees may not enter into vendor contracts, sign client Statements of Work
+(SOWs), or make binding financial commitments unless explicitly authorized in the Delegated Authority
+Matrix (Band L5 and above).
+4.4 Practical Example & FAQ
+Practical Example: An L2 Software Engineer is asked to temporarily cover sprint planning while her L4
+Tech Lead is on 2-week medical leave. Her Engineering Manager documents this as a temporary
+developmental stretch assignment in HRIS without altering her base grade, ensuring clear expectations.
+FAQ — Can an employee request a copy of their official Role Description Document? Yes. All
+employees can download their signed RDD anytime from HRIS > My Profile > Job Documents or
+request a certified copy from hr-helpdesk@abctech-chennai.example.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 05 • Policy Code: ABC-POL-005
+Chapter 5: Recruitment and Selection Policy
+Owner: Talent Acquisition (HR) • Effective: January 1, 2026 • Contact: careers@abctech-chennai.example
+5.1 Purpose and Scope
+This policy governs merit-based talent acquisition, interview panels, background verification, and offer
+issuance at ABC Technologies Pvt. Ltd. It applies to all hiring managers, interviewers, recruitment
+agencies, and candidates for permanent, contract, and internship positions in Chennai.
+5.2 Selection Stages and Service-Level Timelines
+ABC Technologies follows a structured, competency-based four-stage selection workflow designed to
+prevent unconscious bias and maintain a 21-calendar-day time-to-offer benchmark.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 8 of 61
+Stage Assessment Activity Evaluator / Panel SLA & Pass Criteria
+Stage 1 Resume Screening & HR
+Call
+Talent Acquisition Specialist Within 3 working days of
+application; role & notice fit.
+Stage 2 Technical / Functional Test Automated Platform / L3+
+Engineer
+Minimum 70% score on coding,
+QA, or domain case study.
+Stage 3 Panel Technical Interview
+(2 Rds)
+Two L4+ Panelists (1 Cross-
+Team)
+Feedback logged in ATS within 24
+hours; rubric ≥ 3.5/5.0.
+Stage 4 Leadership & Culture Fit
+Round
+Department Head (L5+) &
+HR Manager
+Final hiring sign-off &
+compensation banding within 48
+hrs.
+5.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities (Referrals): Employees referring candidates via the Employee Referral
+Portal receive a bonus of INR 15,000 (for L1–L2 hires) or INR 30,000 (for L3–L5 hires) after the
+referred employee completes 6 months of confirmed service.
+Manager Responsibilities: Submit an approved Manpower Requisition Form (MRF) in HRIS before
+sourcing begins, complete mandatory Interviewer Bias Training, and submit structured scorecards
+within 24 hours of each interview.
+Workflow & Approvals: Budgeted replacement hires require HR Head and Finance Controller
+approval (2-day SLA). Unbudgeted new headcount requires additional CEO/COO sign-off (4-day SLA).
+Pre-employment Background Verification (BGV) covering past 7 years of employment, education, and
+criminal records is mandatory prior to or within 15 days of joining.
+Rules & Restrictions: Employees cannot interview relatives, former close associates, or personal
+referrals. Verbal salary commitments by hiring managers are strictly prohibited; only written offers
+signed by the Head of HR are valid.
+5.4 Practical Example & FAQ
+Practical Example: A Senior Developer refers a former college classmate for an L3 Backend Engineer
+opening. The developer submits the resume through the referral portal and recuses himself from the
+technical interview panel. Once the candidate joins and completes her 6-month probation confirmation,
+HR processes the INR 30,000 referral payout in the next payroll cycle.
+FAQ — What happens if a candidate fails Background Verification (BGV)? Any falsification of
+academic credentials, employment dates, or relieving letters results in immediate revocation of the offer or
+termination of employment without notice under Chapter 15 (Employee Code of Conduct).
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 06 • Policy Code: ABC-POL-006
+Chapter 6: Employee Onboarding Process
+Owner: Human Resources & IT Support • Effective: January 1, 2026 • Contact: onboarding@abctech-
+chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 9 of 61
+6.1 Purpose and Scope
+This policy defines the end-to-end induction, documentation, workstation provisioning, and 30-day
+integration process for new joiners at ABC Technologies Pvt. Ltd. It applies to all new full-time
+employees, fixed-term contractors, and interns reporting to our Chennai headquarters.
+6.2 Phased Onboarding Schedule
+New hires join on designated Monday induction cohorts (or the next working day if Monday is a
+gazetted holiday) at 9:30 AM at the 3rd Floor Reception, Taramani IT Park.
+Timeline Lead Owner Mandatory Onboarding Deliverables
+Day -5 to -1 HR & IT Support Digital document upload (PAN, Aadhaar, UAN, Bank details),
+Employee ID generation (ABC-EMP-XXXX), laptop imaging, and
+Microsoft 365/Jira account creation.
+Day 1 (AM) HR Operations Original certificate verification, biometric attendance enrollment,
+RFID access badge issuance, EPF/ESI nomination forms, and
+Employee Handbook sign-off.
+Day 1 (PM) IT Support Encrypted laptop handover, MFA setup, VPN configuration, and
+InfoSec orientation.
+Days 2 – 5 Reporting Manager &
+Buddy
+Assignment of an L3+ Onboarding Buddy, codebase/process
+walkthrough, and 30-60-90 day goal setting.
+Days 6 – 30 L&D & Compliance Completion of mandatory InfoSec, POSH, and AI Usage e-
+learning modules within 15 days; Day-30 HR check-in survey.
+6.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Submit all digital KYC documents at least 3 working days before joining,
+bring original educational and relieving certificates on Day 1, and complete mandatory compliance
+courses within 15 calendar days.
+Manager Responsibilities: Raise the IT Provisioning Ticket at least 4 working days before the join
+date, assign a peer Onboarding Buddy, and conduct a formal 30-day alignment review.
+Workflow & Approvals: HR triggers the automated New Hire Checklist in HRIS upon offer
+acceptance. IT Support provisions hardware within 48 hours of ticket receipt. Payroll activation occurs
+once HR verifies original documents and bank proof by Day 3.
+Rules & Restrictions: Temporary visitor badges issued on Day 1 must be exchanged for permanent
+photo ID cards by Day 3. Production repository access is blocked until the new joiner passes the Day-
+15 Information Security assessment.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 10 of 61
+6.4 Practical Example & FAQ
+Practical Example: Priya joins as a QA Analyst on Monday, February 2, 2026. By 10:45 AM she receives
+Employee ID ABC-EMP-0251 and her RFID badge; by 2:30 PM IT Support hands over her pre-configured
+Linux/Windows laptop with MFA active; by 4:00 PM her L3 QA Buddy walks her through the test
+automation repository.
+FAQ — What if a new joiner's previous employer has not yet issued a formal relieving letter? A
+copy of the accepted resignation email plus the final payslip may be accepted provisionally for 30 calendar
+days with Head of HR approval, failing which confirmation is withheld.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 07 • Policy Code: ABC-POL-007
+Chapter 7: Employment Types and Classifications
+Owner: Human Resources & Legal • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-
+chennai.example
+7.1 Purpose and Scope
+This policy defines the legal and administrative employment categories recognized by ABC Technologies
+Pvt. Ltd. under Indian labor regulations, clarifying eligibility for statutory benefits, leave, and notice
+periods across our Chennai workforce.
+7.2 Classification Categories and Benefit Eligibility
+Every individual working at or for ABC Technologies is classified into one of four distinct categories in the
+HRIS master database:
+Classification Contractual Nature Benefits & Leave Eligibility Standard Notice Period
+1. Permanent Full-
+Time
+Indefinite tenure after 6-
+month probation
+confirmation.
+Full EPF, Gratuity, GMC
+insurance, 24 annual leaves,
+bonus.
+60 calendar days (30 days
+during probation).
+2. Probationary Full-
+Time
+First 6 months of regular
+full-time employment.
+EPF, GMC insurance, 1
+Casual/Sick leave per month
+accrued.
+30 calendar days by either
+party.
+3. Fixed-Term
+Contractor
+Direct or agency
+contract for 3 to 12
+months.
+Consolidated monthly fee;
+statutory ESI/PF per agency;
+12 leaves/yr.
+30 calendar days or per
+SOW clause.
+4. Student Intern /
+Trainee
+Academic internship for
+2 to 6 months.
+Monthly stipend (INR
+15,000–25,000); 1
+leave/month; no bonus.
+15 calendar days by either
+party.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 11 of 61
+7.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Adhere to the specific terms of their appointment letter or engagement
+agreement and avoid misrepresenting contractor or intern status as permanent representation to
+external clients.
+Manager Responsibilities: Ensure contractors and interns are assigned clearly scoped project
+deliverables and do not supervise permanent full-time employees.
+Workflow (Conversion from Intern/Contractor to Permanent): At least 30 days prior to
+contract/internship expiry, the Department Head submits a Conversion Request in HRIS. The
+candidate completes an L4+ technical assessment and HR interview, followed by Head of HR and
+Finance Controller approval.
+Rules & Restrictions: Fixed-term contracts may not be renewed beyond 24 cumulative months
+without converting the role into a permanent position or closing the assignment, in compliance with
+Tamil Nadu Shops and Establishments norms.
+7.4 Practical Example & FAQ
+Practical Example: A final-year B.Tech student from Anna University completes a 6-month internship in
+the Software Development department earning INR 20,000/month. Based on strong mentor feedback, her
+manager initiates a conversion workflow 35 days before internship completion, transitioning her into an L1
+Graduate Trainee permanent role.
+FAQ — Do internships count toward the 6-month probation period upon conversion? Yes. Up to 3
+months of continuous, verified internship service at ABC Technologies may be credited toward the
+probation period upon written approval by the Head of HR.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 08 • Policy Code: ABC-POL-008
+Chapter 8: Probation and Confirmation Policy
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+8.1 Purpose and Scope
+This policy establishes the evaluation criteria, review timelines, and confirmation procedures for newly
+hired full-time employees at ABC Technologies Pvt. Ltd. It applies to all permanent hires across Bands
+L1 to L6 from their date of joining in Chennai.
+8.2 Probation Duration and Evaluation Milestones
+All new full-time employees serve a mandatory probationary period of 6 calendar months (180 days)
+from their date of joining. During this period, mutual suitability, technical competence, cultural alignment,
+and attendance discipline are assessed.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 12 of 61
+Review Gate Trigger Timeline Assessment Focus & Required Action
+90-Day Check-In Day 85 – 90 from joining Informal developmental review by Reporting Manager in HRIS;
+flags early skill gaps or attendance issues.
+165-Day
+Evaluation
+Day 165 from joining HRIS auto-triggers formal Probation Appraisal Form to Reporting
+Manager; employee submits self-reflection.
+Confirmation
+Decision
+Day 175 from joining Manager & Dept Head recommend: (a) Confirm, (b) Extend by
+90 days, or (c) Terminate for non-performance.
+Confirmation
+Letter
+Day 180 from joining Head of HR issues formal Confirmation Letter; unlocks full
+Privilege Leave balance and 60-day notice terms.
+8.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete all mandatory onboarding trainings within 15 days, achieve 90-
+day and 180-day probation goals, and maintain at least 95% attendance punctuality.
+Manager Responsibilities: Provide documented feedback at Day 90 and submit the formal Day-165
+confirmation recommendation on time. Managers cannot recommend termination at Day 175 unless
+documented coaching was logged at or before Day 120.
+Workflow & Approvals: Upon Manager submission at Day 165, the Department Head reviews within
+3 working days, and the Head of HR signs off by Day 178. Probation extensions (maximum one
+extension of 3 months / 90 days) require a written Performance Improvement Plan (PIP) co-signed by
+HR.
+Rules & Restrictions: Confirmation is never automatic by passage of time; an employee remains on
+probation until a written Confirmation Letter is issued by HR.
+8.4 Practical Example & FAQ
+Practical Example: At Day 90, an L2 Cloud Engineer struggles with Terraform module standards. His
+manager logs a constructive mid-probation note and pairs him with an L4 mentor. By Day 165, his code
+quality exceeds expectations, and he receives his formal Confirmation Letter on Day 180.
+FAQ — Are employees eligible for Privilege Leave (PL) during probation? Employees accrue 1.25
+days of Privilege Leave per month during probation, but accrued PL can only be availed after formal
+confirmation (cross-reference Chapter 11: Leave Entitlements).
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 09 • Policy Code: ABC-POL-009
+Chapter 9: Working Hours and Office Timings
+Owner: Operations & Human Resources • Effective: January 1, 2026 • Contact: ops-admin@abctech-
+chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 13 of 61
+9.1 Purpose and Scope
+This policy defines standard working days, daily office hours, core collaboration windows, and break
+allowances at ABC Technologies Pvt. Ltd. It applies to all 250 employees working at our Chennai
+headquarters or remotely.
+9.2 Standard Schedule and Flexi-Window Rules
+ABC Technologies operates on a 5-day workweek from Monday to Friday, with Saturday and Sunday
+designated as weekly offs. Standard office hours are 9:00 AM to 6:00 PM IST (9 hours gross, comprising
+8 working hours and 1 hour of cumulative meal/rest breaks).
+Schedule Component Standard Timing (IST) Operational Policy & Flexi Guidelines
+Standard Work Shift 9:00 AM – 6:00 PM Default shift for all 8 departments (40 net working
+hours/week).
+Flexi-Arrival Window 8:30 AM – 10:00 AM Employees may log in between 8:30 AM and 10:00
+AM provided they complete 8 net working hours
+(e.g., 9:45 AM – 6:45 PM).
+Mandatory Core Hours 10:30 AM – 4:30 PM All staff (in-office and WFH) must be reachable for
+meetings and sprints.
+Lunch & Tea Breaks 1:00 PM – 2:00 PM (Flex) 45-minute lunch break plus one 15-minute afternoon
+refreshment break.
+IT Support Shift B 1:00 PM – 10:00 PM Rotational shift for 6 IT Support/Operations staff
+supporting European/US clients; includes INR
+350/day shift allowance.
+9.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete 8 net working hours daily, remain active on Microsoft Teams
+during the 10:30 AM – 4:30 PM core window, and inform the Reporting Manager before 9:30 AM if
+delayed beyond 10:00 AM.
+Manager Responsibilities: Schedule recurring team stand-ups and client calls within the 10:30 AM –
+4:30 PM core window and publish rotational Shift B rosters at least 14 days in advance.
+Workflow (Shift Change Request): Employees requesting a temporary shift adjustment (e.g., for
+medical therapy or international client overlap) submit a Shift Adjustment Request in HRIS at least 3
+working days in advance for Manager and HR approval.
+Rules & Restrictions: Working outside 7:00 AM – 9:00 PM inside the Taramani IT Park office requires
+prior written security clearance from Operations. Female employees working past 8:00 PM are
+provided company-sponsored GPS-tracked cab drops under Tamil Nadu labor safety rules.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 14 of 61
+9.4 Practical Example & FAQ
+Practical Example: Due to heavy monsoon traffic on OMR in Chennai, a Marketing Specialist arrives at
+9:50 AM. Because this falls within the 8:30 AM – 10:00 AM flexi-window, it is not marked late; she
+completes her 8 net working hours by logging out at 6:50 PM.
+FAQ — Are Saturdays ever working days? Saturdays and Sundays are regular weekly offs. Any urgent
+release support on a weekend is governed strictly by Chapter 14 (Overtime and Compensatory Off
+Policy).
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 10 • Policy Code: ABC-POL-010
+Chapter 10: Attendance and Punctuality Policy
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+10.1 Purpose and Scope
+This policy sets clear rules for daily attendance logging, grace periods, regularization deadlines, and
+chronic tardiness management at ABC Technologies Pvt. Ltd. It applies to all 250 employees across all
+bands and departments.
+10.2 Attendance Capture and Grace Rules
+Attendance is recorded via biometric/RFID turnstiles at the Taramani IT Park office and via geo-tagged
+web check-in on the HRIS portal during approved Work From Home (WFH) days. The monthly attendance
+cycle runs from the 21st of the previous month to the 20th of the current month.
+Attendance Condition System Threshold Payroll & Leave Impact
+Full-Day Present Login by 10:00 AM & ≥ 8:00 net
+hrs
+100% paid workday credited.
+Grace Allowance Login 10:01 AM – 10:15 AM Allowed up to 3 occasions per attendance cycle
+without penalty.
+Late Mark / Half-Day Login after 10:15 AM or < 8:00
+net hrs
+4th late mark in a cycle deducts 0.5 day Casual
+Leave (or LOP if zero balance).
+Short Attendance Net work hours between 4:00
+and 6:59
+Automatically marked as 0.5 day Absent unless
+regularized with half-day leave.
+Uninformed Absence < 4:00 net hrs & no leave
+applied
+Marked Loss of Pay (LOP); 3 consecutive days
+triggers absconding notice.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 15 of 61
+10.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Punch in and out accurately every working day, apply for attendance
+regularization (missed punch or client visit) within 3 working days, and reconcile all attendance
+anomalies before the 21st of each month.
+Manager Responsibilities: Approve or reject pending attendance regularization requests in HRIS
+within 2 working days and counsel team members who exceed 3 late marks in a cycle.
+Workflow (Attendance Regularization): Employee selects the date in HRIS > Attendance >
+Regularize, chooses a reason code (Forgot Badge, Client Meeting, Outdoor Duty, System Error),
+and submits. The Reporting Manager approves within 48 hours; HR locks payroll attendance on the
+22nd of each month.
+Rules & Restrictions: Buddy punching (swiping another employee's RFID card) is a major disciplinary
+offense resulting in immediate suspension and investigation under Chapter 15 (Employee Code of
+Conduct).
+10.4 Practical Example & FAQ
+Practical Example: An engineer visits a client data center in Siruseri at 9:00 AM and returns to Taramani
+at 2:00 PM. He submits an Outdoor Duty regularization request in HRIS the same afternoon, which his
+manager approves the next morning, preserving full attendance credit.
+FAQ — What happens if an employee forgets to submit a regularization before the 22nd payroll
+cutoff? Any Loss of Pay (LOP) deducted due to late regularization is reimbursed in the subsequent
+month's payroll once approved by the Manager and HR Head.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 11 • Policy Code: ABC-POL-011
+Chapter 11: Leave Entitlements
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+11.1 Purpose and Scope
+This policy outlines annual paid leave categories, accrual formulas, carry-forward ceilings, and statutory
+leaves available to employees of ABC Technologies Pvt. Ltd. It applies to all full-time employees based
+in Chennai, following the calendar leave year (January 1 to December 31).
+11.2 Annual Paid Leave Schedule (24 Core Days + Holidays + Statutory)
+Confirmed full-time employees receive 24 days of core annual paid leave (15 Privilege Leaves + 9
+Casual/Sick Leaves), in addition to 12 paid public holidays (8 fixed national/Tamil Nadu holidays + 4
+optional regional/festival holidays) and statutory leaves.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 16 of 61
+Leave Type Annual Quota Accrual & Eligibility Carry-Forward & Encashment Rules
+Privilege Leave (PL) 15 Days / Year Accrues at 1.25
+days/month; usable after 6-
+month confirmation.
+Carry forward up to 30 days max;
+excess lapses Dec 31. Encashable
+only at exit.
+Casual / Sick Leave
+(CSL)
+9 Days / Year Credited 0.75 days/month
+from Day 1 (including
+probation).
+Zero carry-forward; unutilized
+balance lapses on December 31 each
+year.
+Public Holidays 12 Days / Year 8 fixed (Republic Day,
+Pongal, Independence
+Day, Diwali, etc.) + 4
+optional.
+Must be availed on designated holiday
+dates; no carry-forward.
+Maternity Leave 26 Weeks Female employees with ≥
+80 working days in
+preceding 12 months.
+Full pay per Maternity Benefit
+(Amendment) Act; up to 8 weeks pre-
+delivery.
+Paternity Leave 10 Working
+Days
+Confirmed male
+employees for up to 2
+surviving children.
+Must be availed within 60 days of
+childbirth; lapses if unused.
+Bereavement Leave 5 Working
+Days
+All full-time staff upon loss
+of immediate family
+member.
+Taken within 15 days of bereavement;
+non-cumulative.
+11.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Check real-time leave balances in HRIS before booking travel and select
+the 4 optional holidays for the year by January 15.
+Manager Responsibilities: Encourage employees to utilize at least 10 Privilege Leaves annually to
+prevent burnout and ensure balanced sprint coverage during festival seasons (Pongal and Diwali).
+Workflow & Approvals: Leave quotas are auto-credited by HRIS on the 1st of each month. Maternity
+Leave requires submitting a medical certificate to hr-helpdesk@abctech-chennai.example at
+least 30 days prior to expected leave start.
+Rules & Restrictions: Casual/Sick Leave cannot be taken for more than 3 consecutive working
+days; absences exceeding 3 days due to illness require a registered medical practitioner's certificate
+and must be billed against Privilege Leave. Sandwich rule applies only if unauthorized leave precedes
+and succeeds a weekend.
+11.4 Practical Example & FAQ
+Practical Example: A confirmed Senior Developer has 34 Privilege Leaves accumulated by December
+20, 2026. Under the 30-day carry-forward cap, 30 days roll over to January 1, 2027, while the excess 4
+days lapse on December 31 unless availed before year-end.
+FAQ — Can an employee encash unused Privilege Leave while still employed? No. Annual leave
+encashment during active service is not permitted; accumulated PL (up to 30 days) is encashed on Basic
+Salary during Full and Final Settlement (cross-reference Chapter 29).
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 17 of 61
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 12 • Policy Code: ABC-POL-012
+Chapter 12: Leave Application and Approval Process
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+12.1 Purpose and Scope
+This policy defines advance notice windows, escalation rules, cancellation procedures, and approval SLAs
+for applying for leave at ABC Technologies Pvt. Ltd. It applies to all employees and approving managers
+across all eight departments.
+12.2 Advance Notice and Approval Matrix
+All leave requests must be submitted exclusively through the HRIS Leave Module (hris.abctech-
+chennai.example/leave). Verbal or instant-message requests without an HRIS entry are invalid.
+Leave Duration / Type Minimum Advance Notice Approving Authority Approval SLA
+Emergency Sick Leave By 9:30 AM on day of
+absence
+Reporting Manager (L4/L5) Within 24 hours of
+submission
+1 – 2 Days Planned
+Leave
+At least 3 working days
+prior
+Reporting Manager (L4/L5) Within 2 working days
+3 – 5 Days Planned
+Leave
+At least 10 working days
+prior
+Reporting Manager (L4/L5) Within 3 working days
+> 5 Consecutive Days At least 21 calendar days
+prior
+Reporting Manager + Dept
+Head
+Within 4 working days
+12.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Document a clear task handover note in the HRIS leave remarks naming
+a backup colleague, set an Outlook Out-of-Office (OOO) auto-reply, and submit post-facto sick leave
+applications within 2 working days of returning to work.
+Manager Responsibilities: Review leave requests within the stated SLA, verify project bandwidth so
+no more than 20% of a delivery squad is absent simultaneously, and provide written business
+justification if rejecting a planned leave request.
+Workflow & Escalation: When an employee submits a leave request, HRIS sends an instant
+notification to the Reporting Manager. If the manager takes no action within 3 working days, HRIS
+automatically escalates the request to the Department Head (L5/L6) for decision within 24 hours.
+Rules & Restrictions: Leave cannot be availed during the notice period without extending the last
+working day by the exact number of leave days taken, except for certified medical emergencies
+approved by the Head of HR (cross-reference Chapter 28).
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 18 of 61
+12.4 Practical Example & FAQ
+Practical Example: A Testing Lead plans a 6-day family trip in May. She applies in HRIS 25 calendar
+days ahead, naming a Senior QA Analyst as her sprint backup. Her Engineering Manager approves within
+24 hours, and the Director of QA completes final sign-off on Day 2.
+FAQ — How does an employee cancel an already approved leave if travel plans change? The
+employee clicks Cancel Approved Leave in HRIS at least 24 hours before the leave start date; the system
+immediately credits the days back and notifies the manager.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 13 • Policy Code: ABC-POL-013
+Chapter 13: Work From Home Policy
+Owner: Human Resources & Operations • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-
+chennai.example
+13.1 Purpose and Scope
+This policy governs hybrid work eligibility, monthly remote-work quotas, workspace security standards,
+and approval workflows at ABC Technologies Pvt. Ltd. It applies to all confirmed full-time employees
+across eligible roles in Chennai.
+13.2 Hybrid Work Quotas and Departmental Eligibility
+ABC Technologies operates a structured Hybrid-First Office Model centered at our Taramani IT Park
+headquarters, balancing in-person collaboration with remote flexibility.
+Employee Group Monthly WFH Quota Specific Conditions & Anchor Days
+Confirmed Tech &
+Corporate Staff
+Up to 8 days / month
+(Max 2 days/week)
+Tuesdays and Thursdays are mandatory In-Office
+Anchor Days for all squads.
+Probationary Employees
+(< 6 mos)
+0 days (Full In-Office) Must work from Chennai HQ during 6-month probation
+for onboarding mentorship.
+IT Support & Facilities
+Ops
+Up to 2 days / month Subject to physical hardware desk and floor coverage
+roster.
+Medical / Maternity
+Extended WFH
+Up to 20 days / month Requires specialist medical certificate, HR Head
+review, and COO approval.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 19 of 61
+13.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Maintain a broadband connection of at least 50 Mbps with power
+backup, connect strictly via the corporate WireGuard VPN, keep camera enabled during client/sprint
+meetings, and log geo-tagged check-in/out in HRIS.
+Manager Responsibilities: Enforce Tuesday/Thursday in-office anchor attendance, approve WFH
+requests fairly, and revoke WFH privileges for 30 days if responsiveness or sprint velocity drops.
+Workflow & Approvals: Employees apply for WFH in HRIS at least 24 hours in advance (except
+during Chennai meteorological Red Alerts, when Operations declares emergency WFH for all staff).
+Reporting Managers approve within 12 working hours.
+Rules & Restrictions: Unused monthly WFH days do not carry forward to the next month. Working
+from outside India or from public cafes/unsecured Wi-Fi networks is strictly prohibited (cross-reference
+Chapter 32: Internet and Email Usage Policy).
+13.4 Practical Example & FAQ
+Practical Example: A confirmed Frontend Engineer works from office on Monday, Tuesday, Thursday,
+and Friday, and applies in HRIS on Tuesday afternoon to work from home on Wednesday. His manager
+approves by Wednesday 8:30 AM, and the engineer checks in via HRIS at 9:05 AM.
+FAQ — Can an employee work from their hometown outside Chennai during their 8 monthly WFH
+days? Domestic remote work within India is permitted for up to 5 consecutive days once per quarter only
+with prior written approval from the Department Head and InfoSec Officer.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 14 • Policy Code: ABC-POL-014
+Chapter 14: Overtime and Compensatory Off Policy
+Owner: Human Resources & Finance • Effective: January 1, 2026 • Contact: payroll@abctech-
+chennai.example
+14.1 Purpose and Scope
+This policy defines eligibility, pre-approval rules, compensatory time-off credits, and overtime
+compensation for extra hours worked on weekly offs or holidays at ABC Technologies Pvt. Ltd. It applies
+to employees in Bands L1 to L4 across all departments.
+14.2 Compensatory Off vs. Overtime Rules
+ABC Technologies promotes sustainable 40-hour workweeks. Extra work on weekends or public holidays
+is permitted only for critical production deployments, server migrations, audit deadlines, or client go-lives.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 20 of 61
+Work Scenario Eligible Bands Compensation / Credit Formula & Validity
+Weekend / Holiday
+Work (4.0 – 5.9 net
+hrs)
+Bands L1 – L4 0.5 Day Compensatory Off credited in HRIS; must be availed
+within 60 calendar days.
+Weekend / Holiday
+Work (≥ 6.0 net hrs)
+Bands L1 – L4 1.0 Full Day Compensatory Off credited in HRIS; must be
+availed within 60 calendar days.
+Statutory Overtime
+Cash Payout
+Non-Exempt Staff
+(L1–L2 Ops/Support)
+Paid at 2.0× hourly Basic+DA rate per Tamil Nadu Shops &
+Establishments Act when Comp-Off cannot be granted.
+Management
+Leadership
+Bands L5 – L6 Exempt from Overtime and Comp-Off; compensated via
+annual performance bonus.
+14.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Obtain written pre-approval in HRIS before working on a Saturday,
+Sunday, or holiday, log biometric/VPN timestamps, and raise the Comp-Off credit claim within 5
+working days of the extra work date.
+Manager Responsibilities: Justify weekend work with a valid Jira release ticket or incident number,
+verify actual login/commit logs before approving Comp-Off, and allow team members to avail earned
+Comp-Off before the 60-day expiry.
+Workflow & Approvals: (1) Manager raises Weekend Work Pre-Approval in HRIS by Friday 4:00 PM;
+(2) Employee logs work hours; (3) Employee submits Comp-Off Credit Request within 5 working days;
+(4) Department Head approves within 3 working days.
+Rules & Restrictions: Unapproved late staying on regular weekdays (Monday–Friday) does not
+qualify for Comp-Off or Overtime. Expired Comp-Offs after 60 days lapse automatically and cannot be
+encashed.
+14.4 Practical Example & FAQ
+Practical Example: Two L3 DevOps Engineers perform a pre-approved database migration on Sunday
+from 10:00 AM to 5:30 PM (7.5 hours). On Monday, they submit Comp-Off claims referencing Change
+Request CHG-2026-089. Upon Director approval, each receives 1.0 Comp-Off valid for 60 days.
+FAQ — Can Compensatory Off be clubbed with Privilege Leave? Yes, up to 2 days of earned Comp-
+Off may be combined with Privilege Leave with 7 days advance manager approval.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 15 • Policy Code: ABC-POL-015
+Chapter 15: Employee Code of Conduct
+Owner: Human Resources & Legal • Effective: January 1, 2026 • Contact: ethics@abctech-chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 21 of 61
+15.1 Purpose and Scope
+This Code of Conduct defines mandatory legal, behavioral, and integrity standards expected of every
+individual representing ABC Technologies Pvt. Ltd. It applies to all 250 employees, interns, contractors,
+and officers at our Chennai headquarters, client locations, and company-sponsored events.
+15.2 Core Conduct Pillars and Disciplinary Matrix
+Employees must act with honesty, protect company assets, obey Indian laws, and avoid conflicts of
+interest. Violations are categorized into three severity tiers:
+Severity Tier Illustrative Violations Corrective / Disciplinary Action
+Tier 1: Minor Unapproved dress-code breach, minor tardiness
+(>3 times), neglecting badge display.
+Verbal coaching followed by documented
+Written Advisory in HRIS.
+Tier 2: Major Repeated unexcused absence, negligent data
+mishandling, disrespectful language,
+moonlighting without disclosure.
+Formal Show-Cause Notice, Written
+Warning, withholding of annual
+increment/bonus.
+Tier 3: Gross
+Misconduct
+Fraud, theft, falsifying records, physical
+violence, sexual harassment, severe IP/data
+theft, substance abuse on premises.
+Immediate suspension pending inquiry;
+Summary Termination without notice or
+severance.
+15.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Read and electronically sign the Code of Conduct annually by January
+31, dress in smart business-casual attire (formal wear during client visits), and disclose any external
+directorships or secondary employment.
+Manager Responsibilities: Model exemplary conduct, enforce rules consistently without favoritism,
+and report suspected Tier 2 or Tier 3 misconduct to HR within 24 hours.
+Workflow (Disciplinary Inquiry): Upon receiving a complaint, HR issues a written Show-Cause
+Notice within 48 hours, giving the employee 3 working days to respond. For Tier 3 allegations, a 3-
+member Disciplinary Committee conducts an impartial inquiry within 10 working days in accordance
+with principles of natural justice before the COO/HR Head issues a final order.
+Rules & Restrictions: Dual employment (moonlighting) for any competing IT firm or client is strictly
+prohibited. Possession of alcohol, tobacco, narcotics, or weapons inside Taramani IT Park premises is
+barred.
+15.4 Practical Example & FAQ
+Practical Example: An L3 Engineer accepts a paid weekend freelance contract building an API for a
+competitor of ABC Technologies without informing HR. Upon discovery during a routine security audit, HR
+initiates a Tier 2/3 disciplinary inquiry for undisclosed moonlighting and conflict of interest.
+FAQ — Are employees permitted to teach weekend guest lectures at colleges in Chennai? Yes,
+unpaid or honorarium-based academic guest lecturing is permitted provided the employee submits an
+Outside Activity Disclosure in HRIS and receives prior approval from their Department Head and HR.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 22 of 61
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 16 • Policy Code: ABC-POL-016
+Chapter 16: Workplace Ethics and Professional Behaviour
+Owner: Ethics Committee & HR • Effective: January 1, 2026 • Contact: ethics@abctech-chennai.example
+16.1 Purpose and Scope
+This policy governs anti-bribery, gift acceptance, conflict-of-interest disclosures, whistleblower protection,
+and everyday professional etiquette at ABC Technologies Pvt. Ltd. It applies to all 250 employees,
+executives, and third-party vendors.
+16.2 Gifts, Hospitality, and Anti-Corruption Thresholds
+ABC Technologies enforces zero tolerance toward bribery and kickbacks under the Indian Prevention of
+Corruption Act and international anti-bribery standards.
+Transaction Type Permissible Limit Mandatory Disclosure & Approval Rule
+Promotional / Festival
+Gifts
+Up to INR 2,500 value Branded diaries, sweets, or calendars allowed; must be
+logged in Ethics Register if > INR 1,000.
+Gifts Exceeding Limit > INR 2,500 value Must be politely declined or surrendered to HR within 48
+hours for charitable donation/raffle.
+Business Meals /
+Hospitality
+Up to INR 3,000 /
+person
+Permitted only during active business discussions;
+prohibited during active vendor RFP tenders.
+Cash, Gift Cards,
+Loans
+INR 0 (Strictly Banned) Zero tolerance; accepting cash or vouchers from
+vendors/clients results in immediate termination.
+16.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete the annual Conflict of Interest (COI) declaration every January,
+treat colleagues with courtesy during meetings and Slack/Teams chats, and report unethical practices
+via the confidential Whistleblower channel (ethics@abctech-chennai.example).
+Manager Responsibilities: Recuse themselves from vendor selection or hiring decisions involving
+relatives or financial interests, and protect whistleblowers from any form of retaliation.
+Workflow (Whistleblower Investigation): Reports sent to ethics@abctech-chennai.example
+are routed directly to the Ethics Committee (Head of HR, Financial Controller, and an Independent
+Legal Advisor). Acknowledgment is sent within 48 hours, and investigation findings are submitted to the
+CEO within 15 working days.
+Rules & Restrictions: Employees may not use company letterhead, email signatures, or corporate
+discounts for personal political campaigning or unauthorized charitable fundraising.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 23 of 61
+16.4 Practical Example & FAQ
+Practical Example: During Diwali, a hardware vendor participating in an active laptop procurement RFP
+sends a smart watch worth INR 12,000 to an IT Support Lead's home address. The Lead immediately
+notifies ethics@abctech-chennai.example and returns the package via courier with a formal HR
+acknowledgment letter.
+FAQ — Can an employee report an ethical concern anonymously? Yes. The web whistleblower form
+at intranet.abctech-chennai.example/ethics-hotline allows anonymous submissions with a
+tracking token for two-way follow-up.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 17 • Policy Code: ABC-POL-017
+Chapter 17: Anti-Harassment and Anti-Discrimination Policy
+Owner: Internal Committee (IC) & HR • Effective: January 1, 2026 • Contact: ic-posh@abctech-
+chennai.example
+17.1 Purpose and Scope
+This policy ensures a safe, dignified, and harassment-free workplace at ABC Technologies Pvt. Ltd. in
+strict compliance with the Sexual Harassment of Women at Workplace (Prevention, Prohibition and
+Redressal) Act, 2013 (POSH Act) and corporate anti-discrimination standards. It protects all employees,
+interns, contractors, and visitors across our Chennai office, remote workspaces, and off-site events.
+17.2 Internal Committee (IC) and Prohibited Conduct
+ABC Technologies maintains a statutory 5-member Internal Committee (IC) reconstituted every 3 years,
+with at least 50% women representation and an external legal/NGO specialist.
+IC Role Designated Member Contact & Statutory Function
+Presiding Officer Ananya Raghavan (VP
+Engineering)
+ic-posh@abctech-chennai.example • Chairs
+inquiries.
+Internal Member 1 Divya Krishnan (Head of HR) Coordinates interim relief, records, and training
+compliance.
+Internal Member 2 Suresh Babu (Director of QA) Conducts witness interviews and evidence review.
+Internal Member 3 Kavitha Nair (Finance Manager) Ensures cross-departmental procedural neutrality.
+External Member Adv. Shanthi Natarajan (Legal
+Expert)
+External POSH legal advisor ensuring statutory
+compliance.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 24 of 61
+17.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete the mandatory annual POSH awareness certification, refrain
+from unwelcome physical, verbal, visual, or digital conduct, and maintain strict confidentiality if involved
+in an IC proceeding.
+Manager Responsibilities: Immediately escalate any observed or reported harassment to ic-
+posh@abctech-chennai.example rather than attempting informal settlement, and implement
+interim team adjustments ordered by the IC.
+Workflow & Statutory Timelines: (1) Aggrieved person submits written complaint to the IC within 3
+months of the incident; (2) IC sends notice to respondent within 7 working days; (3) Respondent
+replies within 10 working days; (4) IC completes inquiry within 90 calendar days and submits report
+to the CEO/COO for action within 60 days.
+Rules & Restrictions: Retaliation against a complainant or witness is a separate gross offense
+punishable by dismissal. Breaching inquiry confidentiality attracts a statutory monetary penalty and
+disciplinary action.
+17.4 Practical Example & FAQ
+Practical Example: A junior analyst receives repeated unwelcome personal messages on Microsoft
+Teams after work hours from a senior colleague. She screenshots the messages and emails ic-
+posh@abctech-chennai.example. Within 48 hours, the IC acknowledges receipt, grants temporary
+project reassignment as interim relief, and initiates formal inquiry proceedings.
+FAQ — Does this policy cover harassment occurring during remote Work From Home video calls?
+Yes. Under the POSH Act and this policy, virtual workspaces, Teams/Slack channels, and business travel
+constitute an extended workplace.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 18 • Policy Code: ABC-POL-018
+Chapter 18: Equal Employment Opportunity
+Owner: Human Resources • Effective: January 1, 2026 • Contact: inclusion@abctech-chennai.example
+18.1 Purpose and Scope
+This policy affirms the commitment of ABC Technologies Pvt. Ltd. to merit-based equal opportunity,
+workplace diversity, and reasonable accommodation for Persons with Disabilities (PwD) in compliance
+with the Rights of Persons with Disabilities Act, 2016. It applies to all recruitment, compensation,
+training, promotion, and termination decisions across all eight departments.
+18.2 Protected Characteristics and Accessibility Commitments
+ABC Technologies prohibits discrimination based on gender, gender identity, sexual orientation, caste,
+religion, regional origin, language, marital status, pregnancy, age, or physical/sensory disability.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 25 of 61
+Inclusion Domain Concrete Organizational Standard at Chennai HQ
+Hiring & Pay Equity Blind technical skill tests; semi-annual gender pay-parity audit across Bands L1–L6
+conducted by HR and Finance.
+Physical Accessibility Wheelchair ramps, tactile elevator signage, accessible washrooms, and reserved
+ground-floor parking at Taramani IT Park.
+Assistive Technology Screen-reader software (NVDA/JAWS), ergonomic adjustable desks, and high-
+contrast monitors provided within 5 working days of request.
+Liaison Officer Designated Equal Opportunity Liaison Officer (Head of HR) reachable at
+inclusion@abctech-chennai.example.
+18.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Use inclusive, professional language in all documentation and meetings,
+collaborate respectfully across diverse cultural backgrounds, and report accessibility barriers promptly.
+Manager Responsibilities: Base all hiring, task allocation, and promotion recommendations strictly on
+documented competency rubrics and objective KPIs.
+Workflow (Reasonable Accommodation Request): An employee or candidate submits an
+accommodation request to inclusion@abctech-chennai.example. The Liaison Officer and
+IT/Facilities Lead evaluate the requirement within 3 working days and deploy approved ergonomic or
+assistive tools within 5 working days at zero cost to the employee.
+Rules & Restrictions: Job postings must never specify age limits, marital status preferences, or
+gender restrictions. Asking personal questions about family planning or religion during interviews is
+strictly forbidden.
+18.4 Practical Example & FAQ
+Practical Example: A visually impaired Backend Developer joins the Software Development team. Prior
+to Day 1, the Equal Opportunity Liaison Officer coordinates with IT Support to install JAWS screen-reader
+licenses and configure accessible documentation templates so the developer is productive immediately.
+FAQ — Is self-disclosure of disability mandatory? No. Disclosure is strictly voluntary and confidential,
+used solely to provide workplace accommodations or statutory tax/benefit support.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 19 • Policy Code: ABC-POL-019
+Chapter 19: Employee Grievance Handling Process
+Owner: Human Resources • Effective: January 1, 2026 • Contact: grievance@abctech-chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 26 of 61
+19.1 Purpose and Scope
+This policy provides a structured, transparent, and timely mechanism for resolving workplace concerns,
+interpersonal conflicts, payroll discrepancies, or policy disputes at ABC Technologies Pvt. Ltd. It applies
+to all 250 employees in Chennai (excluding sexual harassment complaints, which are handled exclusively
+under Chapter 17).
+19.2 Three-Tier Grievance Escalation Matrix
+Employees are encouraged to resolve routine operational issues through open dialogue first, escalating
+formally through three structured tiers if unresolved:
+Tier Resolution Authority Submission Channel Resolution SLA & EscalationTrigger
+Tier 1 Reporting Manager (or
+HRBP if manager is
+involved)
+1-on-1 Meeting or HRIS
+Grievance Ticket
+3 working days; auto-escalates to
+Tier 2 if unresolved or
+unacknowledged.
+Tier 2 Department Head (L5/L6)
+& HR Manager
+grievance@abctech-
+chennai.example
+5 working days; formal mediation
+meeting and written resolution order.
+Tier 3 Grievance Redressal
+Committee (GRC) & COO
+Formal Appeal in HRIS
+Portal
+7 working days; final binding
+corporate decision issued in writing.
+19.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Raise grievances in good faith within 30 calendar days of the underlying
+event, provide factual dates and supporting evidence, and participate constructively in mediation
+sessions.
+Manager Responsibilities: Listen objectively without defensiveness, document agreed action items in
+HRIS within 24 hours of a Tier 1 meeting, and never penalize a team member for raising a grievance.
+Workflow & Approvals: Upon ticket creation in HRIS > Employee Relations > Grievance,
+HR assigns a unique tracking ID (GRV-2026-XXX) within 1 working day. If the grievance concerns the
+Reporting Manager, the employee selects Bypass Manager to route directly to Tier 2 HR Mediation.
+Rules & Restrictions: Any supervisor found retaliating against an employee who filed a good-faith
+grievance (e.g., via sudden rating downgrades or undesirable task shifts) faces immediate Tier 2
+disciplinary action.
+19.4 Practical Example & FAQ
+Practical Example: A Marketing Associate believes her quarterly incentive calculation was misapplied
+due to a campaign attribution error. She logs ticket GRV-2026-042 at Tier 1; when her manager is
+traveling, the ticket auto-escalates on Day 4 to Tier 2, where the Head of Marketing and Finance verify the
+CRM logs and issue an arrears adjustment within 48 hours.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 27 of 61
+FAQ — Can an employee bring a colleague as a witness during a Tier 3 GRC hearing? Yes, the
+aggrieved employee may be accompanied by one fellow full-time employee from the Chennai office as an
+observer during Tier 3 hearings.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 20 • Policy Code: ABC-POL-020
+Chapter 20: Performance Management and Appraisal
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+20.1 Purpose and Scope
+This policy establishes the continuous feedback, semi-annual review, rating calibration, and Performance
+Improvement Plan (PIP) framework at ABC Technologies Pvt. Ltd. It applies to all permanent full-time
+employees across all eight departments in Chennai.
+20.2 Annual Appraisal Cycle and Rating Scale
+ABC Technologies follows a January 1 to December 31 performance cycle with two formal review gates:
+a developmental Mid-Year Check-In (July 1–20) and a formal Annual Appraisal (January 5 – February
+15). Employees who join on or before September 30 are eligible for the current cycle; October–December
+joiners receive prorated increments in the following July mini-cycle.
+Rating Descriptor Target Dist. Performance Standard & CompensationImpact
+5 Outstanding ~10% Consistently exceeds all OKRs; high impact;
+eligible for top increment & fast-track promotion.
+4 Exceeds Expectations ~25% Surpasses core deliverables with strong quality
+and leadership; above-average merit hike.
+3 Meets Expectations ~55% Reliably delivers all role KPIs and embodies
+core values; standard annual merit increment.
+2 Needs Improvement ~8% Partial delivery gaps; ineligible for merit hike;
+placed on structured 60-day coaching plan.
+1 Unsatisfactory ~2% Fails core role requirements; placed on
+mandatory 60-day formal PIP with HR oversight.
+20.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Document quarterly OKR progress in HRIS, submit comprehensive self-
+appraisals by January 12, and actively engage in developmental feedback.
+Manager Responsibilities: Conduct monthly 1-on-1 check-ins, provide evidence-based ratings free
+from recency bias, participate in cross-departmental calibration panels, and deliver appraisal feedback
+meetings by February 20.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 28 of 61
+Workflow & Approvals: (1) Self-Review (Jan 5–12); (2) Manager Assessment (Jan 13–24); (3)
+Department Calibration with HR & Finance (Jan 25–Feb 5); (4) COO/CEO Budget Sign-off (Feb 10);
+(5) Increment Letters issued February 25, effective April 1 payroll.
+Rules & Restrictions: An employee rated 1 (Unsatisfactory) is placed on a 60-day Performance
+Improvement Plan (PIP) with bi-weekly milestone reviews. Successful PIP completion restores regular
+status; failure to meet PIP targets results in separation with standard notice pay.
+20.4 Practical Example & FAQ
+Practical Example: A Software Engineer delivers 98% of sprint story points, reduces API latency by 35%,
+and mentors two L1 trainees. During calibration, her rating is validated at 4 (Exceeds Expectations),
+yielding a 14% merit increment effective April 1.
+FAQ — Can an employee appeal an annual performance rating? Yes. Within 5 working days of
+receiving the final rating, an employee may submit an evidence-backed Rating Review Request in HRIS
+for review by the Department Head and Head of HR.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 21 • Policy Code: ABC-POL-021
+Chapter 21: Salary Structure and Payroll Processing
+Owner: Finance & Payroll (HR) • Effective: January 1, 2026 • Contact: payroll@abctech-chennai.example
+21.1 Purpose and Scope
+This policy explains Cost-to-Company (CTC) salary components, statutory deductions, monthly payroll
+cutoff dates, and tax declaration timelines at ABC Technologies Pvt. Ltd. It applies to all 250 employees
+on the Chennai payroll.
+21.2 Standard CTC Structure and Monthly Payroll Calendar
+Salaries are credited via NEFT/RTGS in Indian Rupees (INR) to the employee's designated Indian salary
+bank account on the last working day of every calendar month.
+Salary Component Standard Formula Taxability & Statutory Treatment
+Basic Salary 40% of Fixed CTC Fully taxable; base for EPF, Gratuity, and Leave
+Encashment calculations.
+House Rent Allowance
+(HRA)
+50% of Basic Salary Tax-exempt under Old Tax Regime upon valid
+Chennai rent receipts & landlord PAN (if rent > INR
+1L/yr).
+Leave Travel Allowance
+(LTA)
+Up to INR 36,000 / year Tax-exempt twice in a 4-year block against domestic
+travel tickets.
+Special / Flexi Allowance Balance of Fixed CTC Fully taxable balancing component paid monthly.
+Employer EPF Contribution 12% of Basic Salary Statutory retirement contribution deposited to
+employee UAN by 15th of next month.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 29 of 61
+Salary Component Standard Formula Taxability & Statutory Treatment
+Statutory Deductions Employee EPF (12%
+Basic) + PT + TDS
+Tamil Nadu Professional Tax (PT) deducted half-
+yearly (Aug & Jan); TDS per chosen tax regime.
+21.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Submit bank account proof and PAN on Day 1, select Old or New
+Income Tax Regime in HRIS by April 20 each year, and upload actual investment/rent proofs by
+January 15.
+Manager Responsibilities: Approve all team attendance regularizations, leaves, and Comp-Offs by
+the 21st of each month so payroll inputs are accurate.
+Workflow & Approvals: (1) Attendance & variable input lock on the 22nd; (2) HR Payroll generates
+draft register on the 24th; (3) Financial Controller audits and approves on the 26th; (4) Bank
+disbursement on the last working day; digital payslips published on HRIS within 24 hours of payout.
+Rules & Restrictions: Salary advances or personal loans against future pay are not offered, except
+emergency medical advances up to 1 month's Net Salary approved jointly by the Head of HR and
+Financial Controller.
+21.4 Practical Example & FAQ
+Practical Example: An employee with a Fixed CTC of INR 12,00,000/year receives an annual Basic of
+INR 4,80,000 (INR 40,000/month), HRA of INR 2,40,000 (INR 20,000/month), Employer PF of INR 57,600,
+and Special Allowance of INR 4,22,400, paid on the last working day of each month.
+FAQ — Whom should an employee contact if there is a TDS or payslip discrepancy? Raise a ticket
+under HRIS > Payroll Query or email payroll@abctech-chennai.example; Finance resolves
+queries within 2 working days.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 22 • Policy Code: ABC-POL-022
+Chapter 22: Employee Benefits and Allowances
+Owner: Human Resources • Effective: January 1, 2026 • Contact: benefits@abctech-chennai.example
+22.1 Purpose and Scope
+This policy details the health insurance, statutory retirement benefits, and wellness allowances provided
+by ABC Technologies Pvt. Ltd. over and above fixed monthly salary. It applies to all permanent full-time
+employees from their date of joining in Chennai.
+22.2 Insurance, Statutory, and Wellness Benefits Schedule
+ABC Technologies sponsors comprehensive medical and financial protection for employees and their
+immediate dependents:
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 30 of 61
+Benefit Program Coverage / Quantum Eligibility & Key Terms
+Group Medical Cover
+(GMC)
+INR 5,00,000 family floater Covers employee, spouse, and up to 2 dependent
+children from Day 1; cashless network across
+Chennai hospitals.
+Parental Top-Up Option Up to INR 3,00,000 Optional voluntary coverage for dependent
+parents; employee pays subsidized group
+premium via payroll.
+Group Personal Accident
+(GPA)
+INR 15,00,000 sum insured 24×7 worldwide accidental death and permanent
+disability coverage; 100% company-paid.
+Gratuity 15 days' Basic per year of
+service
+Payable under Payment of Gratuity Act upon
+completing 5 years of continuous service (or
+death/disability).
+Broadband & Telecom
+Allowance
+Up to INR 1,500 / month Reimbursed monthly against GST
+broadband/mobile bills for eligible hybrid roles
+(Bands L2–L6).
+Annual Preventive Health
+Check
+Up to INR 3,500 / year Cashless voucher at partnered Chennai diagnostic
+centers for confirmed employees aged 25+.
+22.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Enroll dependents (spouse/newborn) in the insurance portal within 30
+calendar days of marriage or childbirth, and retain e-health cards on mobile devices.
+Manager Responsibilities: Support employees utilizing preventive health checkups or medical claims
+without penalizing attendance when properly logged.
+Workflow (GMC Dependent Addition / Claim): Employees update dependent details in HRIS >
+Benefits > Insurance within 30 days of life events. HR transmits endorsement batches to the
+TPA insurer on the 1st and 15th of each month. Cashless hospitalization requires presenting the TPA
+e-card and employee ID at network hospitals at least 24 hours prior to planned admission (or within 24
+hours of emergency admission).
+Rules & Restrictions: Dependents missed beyond the 30-day enrollment window can only be added
+during the annual policy renewal on April 1.
+22.4 Practical Example & FAQ
+Practical Example: A Senior QA Engineer welcomes a newborn daughter on June 10, 2026. He uploads
+the hospital birth summary to the HRIS Insurance portal on June 18 (within the 30-day window), and his
+daughter is added to the INR 5,00,000 family floater effective July 1.
+FAQ — Are employees covered under Employees' State Insurance (ESI)? Employees whose gross
+monthly salary is INR 21,000 or less are covered under statutory ESIC rules instead of private GMC, per
+Indian law.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 23 • Policy Code: ABC-POL-023
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 31 of 61
+Chapter 23: Travel and Expense Reimbursement
+Owner: Finance & Operations • Effective: January 1, 2026 • Contact: expenses@abctech-chennai.example
+23.1 Purpose and Scope
+This policy establishes travel booking rules, per-diem meal ceilings, hotel caps, and reimbursement
+timelines for official business travel at ABC Technologies Pvt. Ltd. It applies to all 250 employees
+traveling locally within Chennai or to domestic/international client locations.
+23.2 Travel Entitlements and Daily Expense Ceilings
+All official outstation travel must be booked through the Operations Travel Desk (travel@abctech-
+chennai.example) at least 7 calendar days in advance to secure corporate fares.
+Expense Category Bands L1 – L3 Ceiling Bands L4 – L6 Ceiling
+Domestic Air / Rail Economy Class Air (>400 km) or 2AC
+Rail
+Economy Class Air (Flexi) or 1AC/2AC
+Rail
+Hotel Stay (Tier-1
+Cities)
+Up to INR 4,500 / night (incl. taxes) Up to INR 7,500 / night (incl. taxes)
+Hotel Stay (Other
+Cities)
+Up to INR 3,200 / night (incl. taxes) Up to INR 5,500 / night (incl. taxes)
+Daily Meal Per-Diem Actuals up to INR 1,000 / day Actuals up to INR 1,500 / day
+Local Chennai
+Conveyance
+Metro/Auto/Cab actuals; personal 2W @
+INR 5/km
+Cab actuals; personal 4W @ INR 10/km
+(with prior approval)
+23.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Obtain a Travel Authorization Number (TRV-2026-XXX) before incurring
+expenses, collect itemized GST tax invoices in the name of ABC Technologies Pvt. Ltd., and submit
+expense claims within 10 working days of return.
+Manager Responsibilities: Verify business necessity before approving travel requests and audit
+expense line items against policy caps within 3 working days of claim submission.
+Workflow & Approvals: (1) Employee submits Travel Request in HRIS; (2) Department Head
+approves (and COO approves international travel); (3) Operations books flights/hotels; (4) Employee
+uploads scanned receipts in HRIS > Expenses within 10 working days; (5) Manager approves in 3
+days; (6) Finance audits and reimburses via NEFT within 7 working days of final audit.
+Rules & Restrictions: Alcohol, tobacco, minibar items, in-room movies, spa services, and traffic fines
+are strictly non-reimbursable. Claims submitted after 30 calendar days are automatically rejected.
+23.4 Practical Example & FAQ
+Practical Example: An L3 Solutions Architect travels from Chennai to Bengaluru for a 2-day client
+workshop. Operations books her IndiGo economy flight and a hotel at INR 4,200/night. She submits GST
+meal receipts totaling INR 1,650 within 4 days of return and receives reimbursement in 6 working days.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 32 of 61
+FAQ — Can an employee request a cash advance before outstation travel? Yes, for trips exceeding 3
+days, employees may request up to 80% of estimated meal/local transit expenses at least 4 working days
+before departure.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 24 • Policy Code: ABC-POL-024
+Chapter 24: Training and Development Programs
+Owner: Learning & Development (HR) • Effective: January 1, 2026 • Contact: lnd@abctech-chennai.example
+24.1 Purpose and Scope
+This policy defines mandatory compliance training, annual learning hour targets, external certification
+sponsorships, and knowledge-sharing initiatives at ABC Technologies Pvt. Ltd. It applies to all 250
+employees across all eight departments.
+24.2 Learning Programs and Certification Sponsorship
+Every full-time employee is expected to complete a minimum of 40 learning hours per calendar year,
+tracked in our Learning Management System (lms.abctech-chennai.example).
+Program Category Target Audience Budget, Format & Service Commitment
+Mandatory Compliance All 250 Employees InfoSec, POSH, Data Privacy, and AI Policy modules;
+100% completion required annually.
+Enterprise Udemy /
+O'Reilly
+All Technical & Ops Staff Unlimited corporate license access provided on Day 1
+for self-paced upskilling.
+External Certification
+Sponsorship
+Confirmed Staff (≥ 1 yr
+tenure)
+100% exam fee reimbursement up to INR 25,000 /
+year (AWS, Azure, ISTQB, PMP, CKA) upon passing;
+12-month retention bond.
+Chennai Tech-Friday
+Talks
+All Departments Weekly 45-minute internal engineering/product brown-
+bag sessions every Friday at 4:30 PM.
+24.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete mandatory compliance trainings within 15 days of assignment,
+achieve 40 annual learning hours, and deliver at least one internal knowledge-sharing session within
+60 days of completing a sponsored external certification.
+Manager Responsibilities: Define an Individual Development Plan (IDP) for every direct report during
+July mid-year reviews and protect 2 hours every Friday afternoon for team learning.
+Workflow (Certification Sponsorship): (1) Employee submits Certification Sponsorship Request in
+LMS at least 15 days before exam registration; (2) Reporting Manager and L&D Lead validate role
+relevance within 3 working days; (3) Employee sits the exam and uploads the official pass certificate;
+(4) Finance reimburses exam fees within 7 working days.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 33 of 61
+Rules & Restrictions: Failed exam attempts are not reimbursed. If an employee resigns within 12
+months of receiving certification sponsorship exceeding INR 10,000, the reimbursed exam fee is
+recovered prorata during Final Settlement (cross-reference Chapter 29).
+24.4 Practical Example & FAQ
+Practical Example: A Backend Engineer gets pre-approval for the AWS Certified Solutions Architect –
+Associate exam (fee INR 13,500). He passes on his first attempt, uploads his digital badge to LMS,
+presents a 30-minute Tech-Friday summary to his squad, and receives full fee reimbursement.
+FAQ — Are external conferences in Chennai or Bengaluru covered under this policy? Yes, speaking
+at or attending approved industry conferences is funded from the departmental L&D budget with
+Department Head and HR approval.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 25 • Policy Code: ABC-POL-025
+Chapter 25: Career Growth and Promotion Policy
+Owner: Human Resources • Effective: January 1, 2026 • Contact: hr-helpdesk@abctech-chennai.example
+25.1 Purpose and Scope
+This policy outlines eligibility criteria, dual career tracks (Technical Specialist vs. People Management),
+promotion cycles, and compensation adjustments at ABC Technologies Pvt. Ltd. It applies to all
+confirmed permanent employees across Bands L1 to L5.
+25.2 Dual Career Tracks and Minimum Eligibility Criteria
+ABC Technologies offers parallel advancement pathways so senior engineers can progress without being
+forced into administrative people management:
+Individual Contributor (IC) Track: L1 Trainee → L2 Engineer → L3 Senior Engineer → L4 Principal /
+Staff Engineer → L5 Chief Architect → L6 Distinguished Engineer.
+Management Track: L1/L2 Individual Contributor → L3 Senior Specialist → L4 Team Lead → L5
+Engineering / Dept Manager → L6 Director / VP.
+Promotion Transition Min. Tenure in Grade Performance RatingRequirement Assessment & Base Hike
+L1 → L2 12 Months Rating ≥ 3 (Meets
+Expectations)
+Manager & Dept Head
+review; 12%–15%
+promotion hike.
+L2 → L3 18 Months Rating ≥ 4 in latest cycle Technical/Functional panel
+interview; 15%–18% hike.
+L3 → L4 24 Months Rating ≥ 4 in two consecutive
+cycles
+Architecture/Leadership
+panel + case study; 18%–
+22% hike.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 34 of 61
+Promotion Transition Min. Tenure in Grade Performance RatingRequirement Assessment & Base Hike
+L4 → L5 / L6 24 – 36 Months Consistent Rating 4 or 5 Executive Promotion Board
+(CTO/COO/HR Head);
+20%–25% hike.
+25.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Demonstrate sustained performance at the target next-level band for at
+least 6 months prior to nomination and maintain 100% mandatory training compliance.
+Manager Responsibilities: Proactively prepare promotion dossiers with concrete project impact
+metrics rather than waiting for employees to threaten resignation.
+Workflow & Approvals: Promotions are processed semi-annually effective April 1 (main cycle) and
+October 1 (mid-year exceptional cycle). Managers submit nominations in HRIS 30 days prior;
+candidates complete a structured panel evaluation; the Calibration Committee and CEO/COO approve
+final promotions.
+Rules & Restrictions: Employees with an active formal Warning Letter or PIP within the past 12
+months are ineligible for promotion. Off-cycle promotions outside April/October are not permitted.
+25.4 Practical Example & FAQ
+Practical Example: An L3 Senior QA Engineer with 26 months in grade achieves Rating 4 in two
+consecutive annual appraisals and architects a cross-product Playwright test framework. Nominated for
+the April 1 cycle, she passes the L4 Principal QA panel and receives an 18% promotion salary revision.
+FAQ — Can an employee switch between the IC Track and Management Track later in their career?
+Yes, lateral transitions at the same band (e.g., L4 Staff Engineer to L4 Team Lead) are supported during
+annual career planning with HR and Department Head approval.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 26 • Policy Code: ABC-POL-026
+Chapter 26: Internal Job Transfer Policy
+Owner: Human Resources • Effective: January 1, 2026 • Contact: careers@abctech-chennai.example
+26.1 Purpose and Scope
+This policy governs internal job postings (IJPs), cross-departmental mobility, and project-to-project
+transfers within ABC Technologies Pvt. Ltd. It applies to all confirmed permanent employees across all
+eight departments in Chennai.
+26.2 Internal Job Posting (IJP) Rules and Eligibility
+To encourage career breadth and retain institutional knowledge, every new or replacement vacancy in
+Bands L2 to L5 is published on the internal IJP Portal (hris.abctech-chennai.example/ijp) for at
+least 7 calendar days before external agency sourcing begins.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 35 of 61
+Transfer Type Eligibility Criteria Release & Transition Timeline
+Employee-Initiated IJP Confirmed employee; ≥ 12
+months in current role;
+Rating ≥ 3; no active PIP.
+Current manager must release the selected employee
+within 30 calendar days of internal offer acceptance.
+Management Project
+Rotation
+Business need across
+squads within same
+department.
+15 calendar days handover; preserves existing grade,
+CTC, and seniority.
+Cross-Department
+Reskilling
+Confirmed staff moving
+(e.g., Testing → Software
+Dev or Support → Ops).
+Includes 60-day structured onboarding plan in receiving
+department; 30-day release window.
+26.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Apply directly via the HRIS IJP Portal and notify their current Reporting
+Manager transparently once shortlisted for an internal interview.
+Manager Responsibilities: Support internal mobility without obstructing eligible team members,
+participate in fair handover planning, and never retaliate against an employee who applies for an IJP.
+Workflow & Approvals: (1) Employee applies on IJP Portal; (2) Receiving Hiring Manager conducts a
+competency interview within 5 working days; (3) HR issues an Internal Transfer Letter upon selection;
+(4) Current and Receiving Managers finalize the exact release date (capped at 30 days) in HRIS.
+Rules & Restrictions: A current manager cannot block an approved IJP transfer beyond 30 calendar
+days unless the COO grants a one-time 15-day extension for a critical client go-live.
+26.4 Practical Example & FAQ
+Practical Example: After 16 months in the IT Support department, a System Administrator completes
+AWS DevOps training and applies for an L2 Cloud Engineer IJP in Software Development. After passing
+the technical interview, IT Support completes his handover within 28 days and transfers him cleanly.
+FAQ — Does an internal lateral transfer at the same band come with an immediate salary hike?
+Lateral transfers at the same band retain existing CTC, while transfers to a higher-band IJP role carry the
+corresponding promotion increment under Chapter 25.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 27 • Policy Code: ABC-POL-027
+Chapter 27: Employee Resignation Policy
+Owner: Human Resources • Effective: January 1, 2026 • Contact: separations@abctech-chennai.example
+27.1 Purpose and Scope
+This policy outlines the formal procedure for voluntary resignation, retention discussions, resignation
+acceptance, and withdrawal rules at ABC Technologies Pvt. Ltd. It applies to all full-time employees,
+probationers, and interns in Chennai.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 36 of 61
+27.2 Resignation Submission and Acceptance Workflow
+Resignations must be submitted formally through the HRIS Separation Portal (hris.abctech-
+chennai.example/resign). Verbal resignations or informal Slack messages do not start the official
+notice period clock.
+Step / Timeline Action Owner Required Deliverable & System Record
+Day 0 Resigning Employee Submits resignation in HRIS stating primary reason and
+proposed Last Working Day (LWD).
+Days 1 – 2 Reporting Manager &
+HRBP
+Conducts mandatory 1-on-1 retention/feedback conversation
+to understand drivers.
+Day 3 Department Head & HR Logs formal Resignation Acceptance in HRIS, confirming
+official LWD per notice policy.
+Day 4 HR Separations Desk Issues formal Resignation Acceptance Letter and triggers
+automated exit clearance checklist.
+27.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Submit resignation respectfully through HRIS, maintain full professional
+productivity throughout the notice period, and refrain from soliciting colleagues or clients to leave ABC
+Technologies.
+Manager Responsibilities: Conduct a constructive, non-coercive retention discussion within 48 hours,
+avoid emotional reactions, and initiate replacement requisition (MRF) and knowledge-transfer planning
+immediately upon acceptance.
+Workflow (Resignation Withdrawal): An employee wishing to withdraw a submitted resignation may
+submit a Revocation Request in HRIS at least 15 calendar days prior to the confirmed Last Working
+Day. Approval requires joint sign-off from the Reporting Manager, Department Head, and Head of HR.
+Rules & Restrictions: Resignation cannot be used to evade an ongoing disciplinary inquiry or POSH
+investigation; in such cases, the company reserves the right to keep resignation acceptance in
+abeyance until inquiry completion.
+27.4 Practical Example & FAQ
+Practical Example: A Senior Frontend Developer submits her resignation in HRIS on Monday, March 2,
+2026, to pursue higher studies. Her manager and HRBP meet with her on Tuesday, and HR issues her
+official Resignation Acceptance Letter on Thursday confirming her 60-day Last Working Day as April 30,
+2026.
+FAQ — Does the notice period start on the day the employee emails their manager or the day they
+submit in HRIS? The official notice period begins on the timestamp of submission in the HRIS Separation
+Portal.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 28 • Policy Code: ABC-POL-028
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 37 of 61
+Chapter 28: Notice Period and Exit Formalities
+Owner: Human Resources & Operations • Effective: January 1, 2026 • Contact: separations@abctech-
+chennai.example
+28.1 Purpose and Scope
+This policy defines mandatory notice period durations, notice shortfall buyout rules, knowledge transfer
+(KT) milestones, and exit interviews at ABC Technologies Pvt. Ltd. It applies to all separating employees
+across all eight departments.
+28.2 Notice Period Matrix and Buyout Conditions
+To protect client delivery commitments and ensure structured knowledge handover, employees must serve
+the notice period specified in their appointment letter:
+Employee Category Mandatory NoticePeriod Notice Buyout & Leave Adjustment Rules
+Confirmed Full-Time (L1–
+L5)
+60 Calendar Days Buyout of up to 30 days allowed only if KT is 100%
+signed off and approved by Dept Head & HR Head;
+calculated on Basic Salary.
+Executive Leadership
+(L6)
+90 Calendar Days Requires Board/CEO waiver for any early release.
+Probationary Full-Time 30 Calendar Days Shortfall recovered on Basic Salary unless waived by
+HR Head.
+Interns / Trainees 15 Calendar Days Must complete final project documentation handover
+before internship certificate release.
+28.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Complete a documented Knowledge Transfer (KT) plan signed by the
+successor/manager at least 7 days before LWD, attend the mandatory confidential HR Exit Interview 3
+days before LWD, and return all IT assets on the final day by 4:00 PM.
+Manager Responsibilities: Assign a KT recipient within 5 days of resignation acceptance, review
+code/documentation handovers weekly, and sign off the KT Completion Certificate in HRIS 3 days prior
+to LWD.
+Workflow & Approvals: (1) KT Plan uploaded in HRIS by Day 7 of notice; (2) Weekly KT checkpoints;
+(3) Manager approves KT Sign-Off at LWD-3; (4) HR conducts 30-minute Exit Interview at LWD-3; (5)
+IT Support revokes system credentials at 5:30 PM on LWD.
+Rules & Restrictions: Privilege Leave or Casual Leave taken during the notice period automatically
+extends the Last Working Day day-for-day. Privilege Leave balances cannot be adjusted against
+unserved notice period days.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 38 of 61
+28.4 Practical Example & FAQ
+Practical Example: A confirmed Backend Engineer has a 60-day notice period ending June 30, 2026, but
+needs to relocate early by June 15. Because she completes full KT by June 10, her Engineering Manager
+and Head of HR approve a 15-day notice buyout, deducting 15 days' Basic Salary in Final Settlement.
+FAQ — Is the HR Exit Interview mandatory? Yes. Completing the Exit Interview form and session is a
+mandatory gate in the exit clearance workflow before Relieving Letters are generated.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 29 • Policy Code: ABC-POL-029
+Chapter 29: Final Settlement and Clearance Process
+Owner: Finance & Human Resources • Effective: January 1, 2026 • Contact: separations@abctech-
+chennai.example
+29.1 Purpose and Scope
+This policy outlines departmental No-Dues clearances, Full and Final (FnF) settlement calculations,
+payout timelines, and statutory relieving documentation at ABC Technologies Pvt. Ltd. It applies to all
+separating employees in Chennai.
+29.2 Four-Department No-Dues Clearance & FnF Components
+Every departing employee must complete digital clearance across four functions by 5:00 PM on their Last
+Working Day (LWD):
+Clearing Department Mandatory Verification & Asset Surrender Items
+1. Reporting Manager /
+PMO
+Signed KT Completion Certificate, Jira ticket closure, and client credential handover.
+2. IT Support Return of company laptop, charger, docking station, test phones, and revocation of
+VPN/M365/GitHub access.
+3. Operations /
+Facilities
+Surrender of RFID access badge, desk/pedestal locker keys, and parking sticker.
+4. Finance & HR Settlement of travel advances, unrecovered certification bonds, notice shortfall, and
+Exit Interview completion.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 39 of 61
+29.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Return all physical hardware in working condition on LWD, submit final
+travel expense claims at least 5 days before LWD, and verify personal email address in HRIS for post-
+exit document delivery.
+Manager Responsibilities: Complete Manager Clearance in HRIS within 24 hours of the employee's
+LWD so payroll processing is not delayed.
+Workflow & Payout Timeline: (1) All 4 No-Dues clearances completed by LWD+2; (2) HR Payroll
+computes FnF statement (unpaid salary days + PL encashment up to 30 days on Basic + Gratuity if ≥ 5
+years service − statutory TDS/PT/recoveries); (3) Finance audits and credits net FnF amount via NEFT
+within 30 calendar days of LWD (and statutory wage dues within 2 working days per Code on Wages);
+(4) HR emails digital Relieving Letter, Experience Certificate, and FnF Statement within 7 working
+days of clearance.
+Rules & Restrictions: Relieving Letters are withheld until all company laptops, RFID badges, and
+outstanding advances are cleared. Employees are reminded of continuing post-employment
+confidentiality obligations under Chapter 35.
+29.4 Practical Example & FAQ
+Practical Example: An employee leaves after 5 years and 4 months of confirmed service with 22 unused
+Privilege Leaves. He surrenders his laptop and RFID badge on LWD, receives his Relieving Letter on
+LWD+5, and receives his FnF credit—including 22 days' Basic PL encashment and statutory Gratuity—on
+LWD+20.
+FAQ — How does a former employee transfer their EPF after leaving ABC Technologies? HR marks
+the Date of Exit on the EPFO Unified Member Portal within 15 days of LWD, enabling the former
+employee to initiate online PF transfer via their UAN.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 30 • Policy Code: ABC-POL-030
+Chapter 30: IT Asset Management Policy
+Owner: IT Support & Finance • Effective: January 1, 2026 • Contact: it-servicedesk@abctech-chennai.example
+30.1 Purpose and Scope
+This policy governs procurement, tagging, custody, audit, refresh cycles, and disposal of all hardware and
+software assets owned by ABC Technologies Pvt. Ltd. It applies to all 250 employees, contractors, and
+IT administrators in Chennai.
+30.2 Asset Lifecycle, Tagging, and Refresh Standards
+Every physical IT asset (laptops, monitors, mobile test devices, servers, networking gear) is recorded in
+the Configuration Management Database (CMDB) with a tamper-evident barcode tag (ABC-IT-2026-
+XXXX) before issuance.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 40 of 61
+Asset Category Standard Lifecycle Allocation & Audit Standard
+Developer / QA
+Laptops
+36 Months (3 Years) Minimum 32 GB RAM, 1 TB NVMe SSD, full-disk
+encryption; eligible for refresh at Month 36.
+Corporate / Ops
+Laptops
+48 Months (4 Years) Minimum 16 GB RAM, 512 GB SSD; refreshed at Month
+48.
+External Monitors &
+Docks
+60 Months (5 Years) 24-inch or 27-inch IPS displays assigned to fixed desks in
+Taramani HQ.
+QA Test Mobile
+Devices
+24 Months (2 Years) Checked out from IT Device Vault; must be returned daily
+by 6:30 PM unless signed out for WFH.
+30.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Acknowledge asset custody digitally in CMDB upon receipt, participate in
+semi-annual physical/remote asset audits (April & October), and report loss or theft within 2 hours.
+Manager Responsibilities: Approve specialized hardware requests (e.g., GPU workstations or
+additional QA devices) and ensure departing team members return assets on LWD.
+Workflow (Asset Allocation & Loss): New or replacement hardware requests are logged in it-
+servicedesk@abctech-chennai.example and fulfilled within 48 hours. In case of theft outside
+the office, the employee must file a Police FIR within 24 hours and submit a copy to IT Support and
+Finance; negligent loss without an FIR incurs depreciated value recovery up to INR 25,000.
+Rules & Restrictions: Employees may not swap laptops with peers, peel off CMDB asset tags, open
+device chassis, or install unauthorized/pirated software. Retired assets are wiped using NIST SP 800-
+88 standards and recycled via e-waste certified vendors.
+30.4 Practical Example & FAQ
+Practical Example: During the October CMDB audit, an L3 Backend Developer's MacBook Pro reaches
+37 months of service. IT Support automatically schedules a hardware refresh ticket, migrates her
+encrypted workspace to a new machine, and wipes the legacy laptop for e-waste disposition.
+FAQ — Can an employee buy their old company laptop at depreciated value during a refresh? No.
+To protect corporate data security and licensing compliance, retired laptops are never sold to employees
+or third parties.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 31 • Policy Code: ABC-POL-031
+Chapter 31: Laptop and Mobile Device Usage
+Owner: IT Support & InfoSec • Effective: January 1, 2026 • Contact: it-servicedesk@abctech-chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 41 of 61
+31.1 Purpose and Scope
+This policy sets endpoint security, physical care, and Bring-Your-Own-Device (BYOD) Mobile Device
+Management (MDM) rules at ABC Technologies Pvt. Ltd. It applies to all company-issued laptops and
+personal smartphones accessing corporate email or Teams.
+31.2 Endpoint Controls and BYOD Mobile Rules
+All corporate endpoints run mandatory Endpoint Detection and Response (EDR) agents,
+BitLocker/FileVault full-disk encryption, and automated OS patch management.
+Device Category Mandatory Security Control Permitted & Restricted Usage
+Corporate Laptops BitLocker/FileVault encryption,
+CrowdStrike EDR, 5-min auto screen
+lock, local admin disabled.
+Strictly for official ABC Technologies work;
+family members must never use the laptop.
+Personal Smartphones
+(BYOD)
+Microsoft Intune App Protection
+(containerized Outlook/Teams), 6-digit
+device PIN/biometric.
+Permitted for M365 email/Teams;
+downloading corporate attachments to
+personal gallery/cloud is blocked.
+USB & External Media USB mass-storage ports blocked by
+default via endpoint DLP policy.
+Temporary USB read-only exception
+requires InfoSec Officer ticket approval.
+31.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Lock screens (Win+L / Ctrl+Cmd+Q) whenever stepping away from a
+desk even for 30 seconds, apply critical OS security patches within 48 hours of prompt, and carry
+laptops in padded backpacks (never checked-in airline luggage).
+Manager Responsibilities: Reinforce clean-desk and screen-lock habits during floor walks and verify
+BYOD compliance for traveling sales/support staff.
+Workflow (Temporary Admin Rights): Developers needing temporary local administrator privileges
+to install an approved SDK submit a Just-In-Time (JIT) Admin Request via IT Service Desk; IT grants a
+time-bound 4-hour elevation token upon Team Lead approval.
+Rules & Restrictions: Jailbroken or rooted mobile devices are automatically blocked from corporate
+M365 and VPN access. Leaving a laptop unattended in a parked car, restaurant, or airport lounge is a
+Tier 2 security violation.
+31.4 Practical Example & FAQ
+Practical Example: A Sales Director configures corporate Outlook on her personal iPhone using
+Microsoft Intune. Intune creates an encrypted work container that blocks copying client proposals into
+personal WhatsApp while leaving her personal photos untouched.
+FAQ — What happens if an employee loses a personal phone that had corporate Outlook
+installed? The employee immediately alerts it-servicedesk@abctech-chennai.example, and IT
+executes a Selective Corporate Wipe via Intune within 15 minutes, erasing only corporate email/Teams
+data.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 42 of 61
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 32 • Policy Code: ABC-POL-032
+Chapter 32: Internet and Email Usage Policy
+Owner: IT Support & InfoSec • Effective: January 1, 2026 • Contact: infosec@abctech-chennai.example
+32.1 Purpose and Scope
+This policy defines acceptable use of corporate internet bandwidth, Wi-Fi networks, official email
+(@abctech-chennai.example), and messaging platforms at ABC Technologies Pvt. Ltd. It applies to
+all 250 employees, contractors, and guests in Chennai and remote locations.
+32.2 Network Access, Email Standards, and Monitoring
+Corporate networks, email accounts, and Microsoft Teams logs are company property monitored by
+automated security gateways for malware, phishing, and Data Loss Prevention (DLP).
+Communication
+Channel Permitted Corporate Standard Prohibited Activities
+Corporate Email
+(M365)
+Official communication using
+standardized ABC signature block; 25
+MB attachment limit.
+Auto-forwarding work emails to personal
+Gmail/Yahoo accounts; sending chain
+mail or spam.
+Office & Remote Wi-Fi WPA3-Enterprise (ABC-Corp-Secure)
+in HQ; WireGuard VPN mandatory on
+home/hotel Wi-Fi.
+Connecting corporate laptops to open
+public airport/cafe Wi-Fi without VPN;
+running personal hotspots/torrents.
+Web Browsing Incidental personal browsing
+(banking/news) during breaks within
+reasonable bandwidth.
+Streaming pirated media, gambling, adult
+content, crypto mining, or unauthorized
+web proxies.
+32.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Report suspicious or phishing emails immediately using the Report
+Phish button in Outlook, verify external sender domains before opening links, and refrain from using
+corporate email to register on personal social media or shopping sites.
+Manager Responsibilities: Request shared departmental mailboxes (e.g., sales-ops@abctech-
+chennai.example) rather than sharing individual passwords, and ensure departing employees'
+mailboxes are archived/delegated upon exit.
+Workflow (Website Unblock / Distribution List): If a legitimate technical documentation site is
+blocked by the Zscaler web filter, the employee logs an IT ticket; IT Support reviews and whitelists safe
+domains within 4 working hours.
+Rules & Restrictions: Employees have no expectation of personal privacy when using corporate
+email, Teams, or internet connections. Sending confidential client source code or databases via email
+attachments instead of encrypted SharePoint links is prohibited.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 43 of 61
+32.4 Practical Example & FAQ
+Practical Example: An Accounts Executive receives an urgent email claiming to be from the CEO
+requesting an immediate wire transfer from a lookalike domain (@abctech-chennal.example). She
+clicks Report Phish in Outlook, enabling InfoSec to quarantine the campaign across all 250 mailboxes
+within 10 minutes.
+FAQ — Are employees tested with simulated phishing exercises? Yes. InfoSec conducts monthly
+unannounced phishing simulations; employees who click simulated links complete a mandatory 10-minute
+refresher module.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 33 • Policy Code: ABC-POL-033
+Chapter 33: Password and Authentication Security
+Owner: Information Security • Effective: January 1, 2026 • Contact: infosec@abctech-chennai.example
+33.1 Purpose and Scope
+This policy establishes password complexity, Multi-Factor Authentication (MFA), Single Sign-On (SSO),
+and privileged credential standards at ABC Technologies Pvt. Ltd. It applies to all human user accounts,
+service accounts, and API keys across all systems.
+33.2 Authentication Standards (NIST SP 800-63B Aligned)
+ABC Technologies enforces corporate SSO (Microsoft Entra ID) protected by phishing-resistant MFA
+across all internal and cloud applications.
+Account Type Password / Secret Requirement Rotation & MFA Rule
+Standard Corporate SSO Minimum 14 characters (passphrase
+encouraged); checked against breached-
+password dictionary.
+Mandatory Microsoft Authenticator /
+FIDO2 MFA; rotated immediately on
+compromise suspicion (no arbitrary 90-
+day reset).
+Privileged / Cloud Root /
+Admin
+Minimum 20 characters randomly
+generated; stored strictly in HashiCorp
+Vault / Keeper Enterprise.
+Hardware FIDO2 security key MFA
+mandatory; rotated every 90 calendar
+days.
+Service Accounts & API
+Keys
+256-bit cryptographic secrets; zero
+interactive login allowed.
+Stored in AWS Secrets Manager /
+Vault; automated rotation every 90
+calendar days.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 44 of 61
+33.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Store all work passwords exclusively in the corporate password manager
+(Keeper Enterprise), never reuse corporate passwords on personal accounts, and never write
+passwords on sticky notes or unencrypted text files.
+Manager Responsibilities: Conduct quarterly access reviews for all team members and never ask a
+subordinate to share their login password during leave.
+Workflow (Password / MFA Reset): Locked accounts can be reset via Self-Service Password Reset
+(SSPR). If an employee loses their MFA phone, they must call the IT Service Desk (+91-44-4812-
+9900) and complete live video identity verification with HR/IT before MFA is re-registered.
+Rules & Restrictions: Account lockout triggers after 5 consecutive failed login attempts for 30
+minutes. Hardcoding passwords, AWS keys, or OAuth tokens into Git repositories is a critical security
+violation (cross-reference Chapter 38).
+33.4 Practical Example & FAQ
+Practical Example: A DevOps Engineer needs temporary access to the production AWS console. Instead
+of using a static IAM password, she authenticates via Entra ID SSO with her YubiKey FIDO2 token and
+assumes a 2-hour role logged in CloudTrail.
+FAQ — Why does ABC Technologies require 14-character passwords without mandatory 90-day
+rotation for standard users? Following NIST SP 800-63B guidance, long unique passphrases paired
+with mandatory MFA and breached-credential monitoring prevent weak predictable password increments
+while stopping credential stuffing.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 34 • Policy Code: ABC-POL-034
+Chapter 34: Information Security Policy
+Owner: Chief Information Security Officer (CISO) • Effective: January 1, 2026 • Contact: infosec@abctech-
+chennai.example
+34.1 Purpose and Scope
+This policy establishes the overarching Information Security Management System (ISMS) governance
+aligned with ISO/IEC 27001:2022 at ABC Technologies Pvt. Ltd. It applies to all 250 employees,
+contractors, information systems, cloud environments, and physical facilities in Chennai.
+34.2 ISMS Governance, Access Control, and Vulnerability SLAs
+Information security at ABC Technologies rests on three core principles—Confidentiality, Integrity, and
+Availability (CIA)—enforced through Least Privilege and Zero-Trust network segmentation.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 45 of 61
+Security Control
+Domain Mandatory Corporate Standard & SLA
+Least Privilege &
+RBAC
+All system access is provisioned strictly via Role-Based Access Control (RBAC);
+quarterly user access recertification by Dept Heads.
+Vulnerability
+Remediation
+Critical (CVSS 9.0–10.0): patched within 48 hours; High (7.0–8.9): 7 days; Medium
+(4.0–6.9): 30 days.
+Penetration Testing Annual external CREST-certified VAPT audit on all client-facing products and
+corporate infrastructure.
+Clean Desk & Screen
+Policy
+No printed confidential documents left on desks overnight; shredders used for
+physical paper disposal.
+34.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Report any suspected security weakness, unauthorized access, or
+malware alert immediately to infosec@abctech-chennai.example (24×7 hotline: +91-44-4812-
+9911), and complete annual ISO 27001 awareness training.
+Manager Responsibilities: Ensure security requirements are included in project scoping, revoke
+project-specific access within 4 hours of team member rotation, and enforce quarterly access reviews.
+Workflow (Security Incident Response): (1) Detection/Report (T+0); (2) InfoSec Triage &
+Containment within 30 minutes for Severity-1 incidents; (3) Eradication & Forensic Analysis; (4) Post-
+Incident Root Cause Analysis (RCA) delivered to CTO/COO within 72 hours.
+Rules & Restrictions: Employees are strictly prohibited from running unauthorized port scanners,
+vulnerability exploits, or shadow cloud accounts (personal AWS/GCP free tiers for company code)
+without written CISO authorization.
+34.4 Practical Example & FAQ
+Practical Example: A critical zero-day vulnerability (CVSS 9.8) is disclosed in an open-source Java
+library used by two customer portals. InfoSec issues a Critical Security Advisory at 10:00 AM, and
+Engineering deploys patched containers across staging and production within 28 hours—well inside the
+48-hour SLA.
+FAQ — Who serves as the Information Security Officer at ABC Technologies? The CISO /
+Information Security Lead reports to the CTO and chairs the monthly Information Security Forum.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 35 • Policy Code: ABC-POL-035
+Chapter 35: Data Privacy and Confidentiality
+Owner: Data Protection Officer (DPO) & Legal • Effective: January 1, 2026 • Contact: dpo@abctech-
+chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 46 of 61
+35.1 Purpose and Scope
+This policy protects Personal Data, client trade secrets, and proprietary intellectual property at ABC
+Technologies Pvt. Ltd. in compliance with India's Digital Personal Data Protection (DPDP) Act, 2023,
+GDPR (for European clients), and signed Non-Disclosure Agreements (NDAs). It applies to all 250
+employees and continues for 5 years post-termination.
+35.2 Privacy Principles and Data Subject Rights
+ABC Technologies processes personal data of employees, candidates, and client end-users strictly for
+lawful, consented purposes with minimal retention.
+Privacy Obligation Operational Rule at ABC Technologies
+Data Minimization Collect only fields strictly required for HR administration or contracted SaaS
+functionality.
+Production Data Ban in
+Dev/QA
+Real customer or employee PII (names, Aadhaar, PAN, emails) is strictly banned in
+Development and QA environments; anonymized synthetic datasets must be used.
+Data Principal /
+Subject Requests
+Access, correction, or erasure requests routed to dpo@abctech-
+chennai.example must be fulfilled within 15 calendar days.
+Personal Data Breach
+Notification
+Any confirmed personal data breach must be escalated to the DPO within 2 hours to
+meet statutory 72-hour regulatory reporting timelines.
+35.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Sign the Employee Confidentiality & IP Assignment Agreement on Day 1,
+mask sensitive PII in support screenshots/logs, and never discuss client names or architecture in
+public places (elevators, commuter trains, cafes).
+Manager Responsibilities: Execute mutual NDAs (via Legal) before sharing technical specifications
+with prospective vendors or partners, and conduct Privacy Impact Assessments (PIAs) for new
+features handling personal data.
+Workflow (Data Principal Erasure / Access Request): (1) Request received at dpo@abctech-
+chennai.example; (2) DPO verifies requester identity within 2 working days; (3) Engineering/HR
+executes data export or deletion across primary databases and backups; (4) Written confirmation
+issued within 15 calendar days.
+Rules & Restrictions: All inventions, source code, documentation, and algorithms created by
+employees during employment or using company resources are the sole intellectual property of ABC
+Technologies Pvt. Ltd.
+35.4 Practical Example & FAQ
+Practical Example: A QA Engineer needs 50,000 user records to benchmark a new search API. Rather
+than exporting production customer records, she uses the internal synthetic data generator approved by
+the DPO to create realistic fictitious records.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 47 of 61
+FAQ — Can an employee include client screenshots in their personal GitHub or LinkedIn portfolio?
+No. Publishing proprietary code, internal architecture diagrams, or client UI screenshots without written
+client and COO approval breaches NDA obligations.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 36 • Policy Code: ABC-POL-036
+Chapter 36: Data Classification and Handling
+Owner: Information Security • Effective: January 1, 2026 • Contact: infosec@abctech-chennai.example
+36.1 Purpose and Scope
+This policy defines the four sensitivity tiers for corporate and client information at ABC Technologies Pvt.
+Ltd. and mandates storage, transmission, labeling, and retention controls for each tier. It applies to all
+documents, emails, databases, and source files created or handled by our 250 employees.
+36.2 Four-Tier Data Classification Matrix
+Every document, spreadsheet, presentation, and dataset must carry a Microsoft Purview sensitivity label
+corresponding to one of four levels:
+Classification Examples of Data Mandatory Storage, Encryption & Sharing Rules
+1. Public Published website blogs,
+approved press releases, job
+postings.
+Unrestricted external distribution after Marketing approval;
+no encryption required.
+2. Internal Employee Handbook, org
+charts, internal SOPs,
+general announcements.
+Stored on SharePoint/ABC-Nexus; accessible to
+authenticated ABC staff; external sharing requires manager
+approval.
+3. Confidential Proprietary source code,
+client SOWs, architecture
+specs, financial budgets.
+Encrypted at rest (AES-256) and in transit (TLS 1.3);
+external sharing requires NDA + expiring password-
+protected SharePoint link.
+4. Restricted Employee PAN/Aadhaar,
+payroll bank details,
+cryptographic keys, client
+production PII.
+Strict need-to-know RBAC + MFA; DLP blocks external
+email/download; retained strictly per statutory schedule
+(e.g., 8 yrs for tax/payroll).
+36.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Apply the correct sensitivity label to every new Office document or email
+(defaulting to Internal if unspecified) and store work files strictly in corporate OneDrive/SharePoint
+rather than local unbacked folders.
+Manager Responsibilities: Audit departmental SharePoint folder permissions semi-annually and
+ensure Restricted folders disable external guest access.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 48 of 61
+Workflow (External Sharing of Confidential Files): Employee places file in a dedicated External-
+Share SharePoint library, applies the Confidential sensitivity label, generates a view-only link restricted
+to the recipient's corporate email domain with a 14-day automatic expiration, and logs manager
+approval.
+Rules & Restrictions: Uploading Confidential or Restricted documents to personal Google Drive,
+Dropbox, WeTransfer, or unapproved consumer AI websites is strictly prohibited and blocked by
+Zscaler DLP.
+36.4 Practical Example & FAQ
+Practical Example: A Financial Analyst prepares the Q2 departmental salary budget spreadsheet. Before
+saving, she applies the Restricted Purview label, which automatically encrypts the workbook, watermarks
+pages, and blocks forwarding outside the Finance group.
+FAQ — How should physical printouts of Confidential or Restricted documents be disposed of?
+They must be placed immediately into the locked cross-cut shredder bins located beside the print stations
+on the 3rd and 4th floors.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 37 • Policy Code: ABC-POL-037
+Chapter 37: Software Development Standards
+Owner: VP Engineering (Software Development) • Effective: January 1, 2026 • Contact: eng-
+standards@abctech-chennai.example
+37.1 Purpose and Scope
+This policy establishes coding conventions, architectural principles, static analysis gates, and
+documentation requirements across all engineering squads at ABC Technologies Pvt. Ltd. It applies to
+all 110 Software Development staff, Tech Leads, and technical contractors.
+37.2 Approved Tech Stack and Code Quality Gates
+To ensure maintainability and cross-squad mobility, projects adhere to ABC Technologies' standardized
+technology stack (TypeScript/React for web frontends; Java 21 Spring Boot, Python 3.12 FastAPI, and
+Node.js 20 LTS for backend microservices; PostgreSQL 16 and Redis for persistence).
+Engineering Quality
+Gate Mandatory Threshold Automated CI/CD Enforcement Tool
+Linting & Formatting 0 errors, 0 warnings ESLint + Prettier (TS/JS); Ruff + Black (Python);
+Checkstyle (Java).
+Unit Test Coverage Minimum 85% line & branch Jest / Pytest / JUnit enforced in GitHub Actions
+before merge.
+Static Code Analysis SonarQube Quality Gate:
+Passed (A)
+0 Blocker/Critical code smells; cyclomatic complexity
+≤ 15 per function.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 49 of 61
+Engineering Quality
+Gate Mandatory Threshold Automated CI/CD Enforcement Tool
+Dependency &
+Container Scan
+0 Critical / High CVEs Snyk / Trivy automated SBOM scan on every pull
+request.
+37.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Write modular, self-documenting code following SOLID principles,
+include meaningful unit tests with every feature PR, and update service README.md and Architecture
+Decision Records (ADRs) when altering system behavior.
+Manager Responsibilities: Enforce quality gates without granting manual bypasses, allocate 15% of
+every sprint capacity to technical debt reduction, and conduct bi-weekly architecture reviews.
+Workflow (Architecture Decision Record - ADR): Introducing a new programming language,
+database engine, or third-party licensed library requires authoring an ADR in Confluence/ABC-Nexus
+and obtaining Architecture Review Board (ARB) approval within 3 working days.
+Rules & Restrictions: Copyleft open-source licenses (such as GPLv3 or AGPL) are strictly prohibited
+in proprietary commercial products; only permissive licenses (MIT, Apache 2.0, BSD) are permitted.
+37.4 Practical Example & FAQ
+Practical Example: A Backend Engineer submits a pull request for a payment webhook handler with 79%
+unit test coverage. GitHub Actions automatically blocks the merge until she adds edge-case tests bringing
+coverage to 88% and passes the SonarQube A-grade gate.
+FAQ — Where are language-specific style guides maintained? Versioned linter configurations and
+style templates are stored in the internal abc-tech/engineering-standards GitHub repository.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 38 • Policy Code: ABC-POL-038
+Chapter 38: Git and Version Control Guidelines
+Owner: Software Development & DevOps • Effective: January 1, 2026 • Contact: devops@abctech-
+chennai.example
+38.1 Purpose and Scope
+This policy governs repository structure, trunk-based branching strategies, commit conventions, Pull
+Request (PR) reviews, and secret scanning on GitHub Enterprise at ABC Technologies Pvt. Ltd. It
+applies to all developers, QA automation engineers, and DevOps personnel.
+38.2 Branching Strategy and Pull Request Rules
+ABC Technologies uses Trunk-Based Development with short-lived feature branches merged into
+protected main branches via peer-reviewed Pull Requests.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 50 of 61
+Branch / Tag Pattern Naming Convention Protection & Merge Policy
+main main (Protected Trunk) Direct pushes & force-pushes disabled; requires 2
+approvals (including 1 L3+ CODEOWNER) + passing
+CI.
+Feature / Bugfix feat/ABC-123-short-
+desc
+fix/ABC-456-short-
+desc
+Must reference a valid Jira issue key; deleted
+automatically after squash-merge; max lifespan 5 days.
+Hotfix Branch hotfix/ABC-789-
+critical
+Branched from release tag; requires 1 L4+ Tech Lead +
+1 DevOps approval for emergency prod patch.
+Release Tags vMAJOR.MINOR.PATCH Signed Semantic Versioning tags generated
+automatically by CI pipeline upon production release.
+38.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Sign all Git commits with verified SSH/GPG keys, follow Conventional
+Commits format (e.g., feat(auth): add mfa token check), keep PRs under 400 lines of code
+for effective review, and run local pre-commit secret hooks (gitleaks).
+Manager Responsibilities: Ensure PRs are reviewed within 1 working day (24 hours) so engineers
+are not blocked, and maintain accurate CODEOWNERS files in every repository.
+Workflow (Accidental Secret Commit Remediation): If GitHub Secret Scanning detects an API key
+or credential in a commit, the developer must revoke/rotate the secret immediately (within 30 minutes),
+notify infosec@abctech-chennai.example, and purge the secret from Git history with DevOps
+assistance.
+Rules & Restrictions: Self-merging one's own Pull Request, committing binary artifacts (>5 MB), or
+pushing secrets/.env files is strictly prohibited.
+38.4 Practical Example & FAQ
+Practical Example: An L2 Engineer finishes Jira ticket FIN-312 on branch feat/FIN-312-invoice-
+pdf (240 lines changed) and opens a PR. GitHub Actions passes all checks, an L3 peer and the L4
+CodeOwner approve within 6 hours, and the PR is squash-merged into main.
+FAQ — Are personal GitHub accounts permitted to clone ABC Technologies repositories? No.
+Developers must use their provisioned corporate GitHub Enterprise account authenticated via Entra ID
+SSO.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 39 • Policy Code: ABC-POL-039
+Chapter 39: Software Testing and Quality Assurance
+Owner: Director of QA (Testing) • Effective: January 1, 2026 • Contact: qa-governance@abctech-
+chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 51 of 61
+39.1 Purpose and Scope
+This policy defines quality engineering processes, testing pyramids, defect severity SLAs, and release
+sign-off criteria at ABC Technologies Pvt. Ltd. It applies to all 40 Testing department professionals and
+software engineering teams.
+39.2 Testing Layers and Defect Severity SLAs
+Quality is built into every sprint through shift-left testing across four environments (Local → Dev →
+Staging/UAT → Production), utilizing Playwright for end-to-end UI automation and k6 for load
+testing.
+Severity Defect Definition Resolution SLA Release Gate Impact
+Sev-1
+(Critical)
+System crash, data corruption,
+security flaw, or core workflow
+blocked with no workaround.
+4 hours (Prod)
+24 hours (Staging)
+Absolute Release
+Blocker (0 open Sev-1
+allowed).
+Sev-2 (Major) Significant feature failure impacting
+business logic; temporary
+workaround exists.
+2 working days Release Blocker unless
+formal CTO/Client waiver
+signed.
+Sev-3 (Minor) Non-critical functional glitch or minor
+UI misalignment.
+1 sprint (10 days) May release with
+documented backlog ticket.
+Sev-4 (Trivial) Typo, cosmetic spacing, or minor
+text enhancement.
+Next planned release Non-blocking.
+39.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities (QA & Dev): Write BDD test cases in Zephyr/Jira during sprint
+refinement, automate all regression test cases within 1 sprint of feature release, and log reproducible
+bug steps with logs/videos.
+Manager Responsibilities: Enforce the Definition of Done (DoD) and refuse pressure to bypass
+staging regression runs before client releases.
+Workflow (Production Release Sign-Off): (1) Feature freeze 48 hours before release; (2) Automated
+Playwright regression suite (100% pass) + k6 performance baseline verified in Staging; (3) QA Lead
+publishes the Release Quality Certificate in Jira; (4) Engineering Manager and Product Owner co-sign
+Go-Live.
+Rules & Restrictions: Developers may never mark their own bug fixes as Closed; only the reporting
+QA Engineer may verify and close resolved defects in Staging.
+39.4 Practical Example & FAQ
+Practical Example: During Staging regression for release v2.4.0, a QA Analyst uncovers a Sev-2
+rounding error in tax calculations. The QA Lead places a hold on the release sign-off until the developer
+fixes the formula and automated regression tests pass.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 52 of 61
+FAQ — What is the target automation coverage for regression suites? Every active product must
+maintain at least 80% automated regression coverage across critical user journeys.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 40 • Policy Code: ABC-POL-040
+Chapter 40: Project Management Guidelines
+Owner: Project Management Office (Operations) • Effective: January 1, 2026 • Contact: pmo@abctech-
+chennai.example
+40.1 Purpose and Scope
+This policy standardizes Agile Scrum delivery cadences, project governance artifacts, risk registers, and
+client status reporting at ABC Technologies Pvt. Ltd. It applies to all Project Managers, Scrum Masters,
+Tech Leads, and delivery squads across Chennai.
+40.2 Standard Agile Delivery Cadence and Governance
+Client delivery squads execute work in standardized 2-week (10-working-day) Scrum sprints tracked in
+Jira and Confluence.
+Ceremony / Artifact Frequency / Timing Mandatory Output & Governance Standard
+Sprint Planning Day 1 of Sprint (2 hrs) Committed sprint backlog with story-pointed tickets;
+capacity capped at 85% to absorb buffers.
+Daily Stand-Up Daily at 10:30 AM (15
+mins)
+Synchronous check-in covering progress, sprint goal
+alignment, and immediate blockers.
+Weekly Status Report
+(WSR)
+Every Friday by 4:00 PM RAG (Red/Amber/Green) health report sent to client
+stakeholders and uploaded to PMO portal.
+Sprint Review & Retro Day 10 of Sprint (2 hrs) Live working software demo to Product Owner + 2
+concrete action items logged from retrospective.
+40.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Update Jira ticket statuses daily before 10:30 AM, log accurate effort
+hours in Tempo Timesheets every Friday, and flag technical blockers within 24 hours.
+Manager Responsibilities: Maintain an active Project Risk & Issue Register (RAID), escalate any
+Amber or Red project status to the Head of Operations within 24 hours, and prevent unapproved scope
+creep.
+Workflow (Scope Change Request - CR): When a client requests out-of-scope features mid-project,
+the Project Manager logs a formal Change Request (CR) with Engineering effort estimates, revised
+timeline, and commercial quote. Work begins only after the client signs the CR addendum.
+Rules & Restrictions: Project Managers may not commit to fixed delivery dates or discounted change
+requests without technical estimation sign-off from the L4+ Tech Lead and commercial approval from
+Sales/Finance.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 53 of 61
+40.4 Practical Example & FAQ
+Practical Example: Mid-way through Sprint 6, a client asks to add an SAP export connector. The Project
+Manager documents CR-2026-019 (80 engineering hours), secures client sign-off, and schedules the
+feature cleanly into Sprint 8 without destabilizing Sprint 6 commitments.
+FAQ — When must a project be flagged as "Red" in the Weekly Status Report? Any variance
+exceeding 15% in budget/effort, a milestone slip beyond 5 working days, or an unresolved Sev-1
+production issue requires an immediate Red status flag.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 41 • Policy Code: ABC-POL-041
+Chapter 41: Customer Support and Communication
+Owner: Customer Success & Operations • Effective: January 1, 2026 • Contact: client-support@abctech-
+chennai.example
+41.1 Purpose and Scope
+This policy sets Service Level Agreements (SLAs), communication etiquette, escalation paths, and Post-
+Incident Review standards for external customer support at ABC Technologies Pvt. Ltd. It applies to all
+Customer Support engineers, Account Managers, and L3/L4 engineering escalations.
+41.2 Customer Support Priority Tiers and SLA Matrix
+All client support inquiries are logged in Jira Service Management (JSM) with automated SLA timers
+based on business impact:
+Priority Tier Business Impact Definition First Response SLA Resolution / WorkaroundSLA
+P1 — Urgent Complete production outage or
+critical data loss affecting all client
+users.
+15 minutes 4 hours (updates every 30
+mins)
+P2 — High Major feature degraded; significant
+business impact with partial
+workaround.
+1 hour 8 business hours
+P3 — Normal Isolated functional bug or
+configuration issue affecting limited
+users.
+4 business hours 3 business days
+P4 — Low General how-to question,
+documentation inquiry, or
+enhancement request.
+1 business day 5 business days
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 54 of 61
+41.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Respond politely, clearly, and empathetically without technical jargon; log
+every client call or email in JSM; and close tickets only after client confirmation or 48 hours of
+unanswered follow-up.
+Manager Responsibilities: Monitor real-time JSM SLA breach dashboards, lead customer war-room
+bridges during P1 incidents, and review monthly Customer Satisfaction (CSAT) scores (target: ≥ 4.6 /
+5.0).
+Workflow (P1 Client Escalation & RCA): (1) P1 ticket logged; (2) L1 Support acknowledges within 15
+minutes and pages on-call L3 Engineering Lead; (3) War-room bridge resolves/mitigates within 4
+hours; (4) Customer Success Manager delivers a written blameless Root Cause Analysis (RCA)
+within 48 hours of incident closure.
+Rules & Restrictions: Support staff must never blame third-party vendors or internal colleagues in
+client emails, nor promise unscheduled product features without Product Management approval.
+41.4 Practical Example & FAQ
+Practical Example: A retail client reports a P1 checkout API timeout at 11:10 AM. L1 Support responds at
+11:18 AM, opens a bridge with the L3 Backend Lead, identifies an expired TLS certificate, rotates it by
+12:45 PM, and sends the formal RCA the next afternoon.
+FAQ — How can enterprise clients reach P1 support outside standard 9:00 AM – 6:00 PM hours?
+Clients on 24×7 Enterprise Support contracts use the dedicated emergency hotline (+91-44-4812-
+9955) and automated PagerDuty webhook.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 42 • Policy Code: ABC-POL-042
+Chapter 42: Database Management and Access Control
+Owner: Database Engineering & InfoSec • Effective: January 1, 2026 • Contact: dba-ops@abctech-
+chennai.example
+42.1 Purpose and Scope
+This policy governs database access controls, schema migrations, backup verification, encryption, and
+query auditing across all production and non-production databases at ABC Technologies Pvt. Ltd. It
+applies to all DBAs, backend developers, data analysts, and DevOps engineers.
+42.2 Database Environment Controls and Backup Standards
+All production databases (PostgreSQL, MySQL, MongoDB, Redis) run in isolated private VPC subnets
+with AES-256 encryption at rest and TLS 1.3 encryption in transit.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 55 of 61
+Database Control Mandatory Technical & Governance Standard
+Zero Standing Prod
+Write Access
+Developers have zero standing access to production databases. Read-only
+troubleshooting requires JIT approval (max 2 hrs) via Teleport/Vault with full session
+recording.
+Schema Migrations All DDL/schema changes must use versioned migration scripts
+(Flyway/Liquibase/Alembic) reviewed in Git and tested on Staging first.
+Automated Backups Continuous Point-in-Time Recovery (PITR) WAL archiving + daily encrypted cross-
+region snapshots retained for 35 days.
+Backup Restore Drills Mandatory automated restore verification executed on the 1st Sunday of every
+month by DBA Ops.
+42.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Write parameterized queries to prevent SQL injection, include backward-
+compatible rollback scripts with every schema migration, and mask PII columns when querying read-
+replicas.
+Manager Responsibilities: Approve JIT production database access requests only for documented
+Sev-1/P1 incidents or approved data fixes, and audit query logs weekly.
+Workflow (Production Data Fix / Hotpatch): Direct ad-hoc UPDATE or DELETE queries in production
+are forbidden. Any urgent data correction requires a peer-reviewed SQL script attached to a Change
+Request, dual approval from the L4 Tech Lead and Lead DBA, execution inside a transaction block
+with row-count verification, and immediate log archiving.
+Rules & Restrictions: Exporting production database dumps (pg_dump) onto developer laptops is
+strictly prohibited under Chapter 35 (Data Privacy and Confidentiality).
+42.4 Practical Example & FAQ
+Practical Example: During a P1 incident, a Backend Lead needs to inspect slow queries on the
+production PostgreSQL replica. She requests a 60-minute JIT read-only session via Teleport; her
+Engineering Manager approves in 5 minutes, and every SQL statement is recorded in the immutable audit
+log.
+FAQ — How are database credentials rotated? Application services retrieve short-lived dynamic
+database credentials automatically from HashiCorp Vault every 24 hours.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 43 • Policy Code: ABC-POL-043
+Chapter 43: API Development and Integration Standards
+Owner: Architecture Review Board (Software Dev) • Effective: January 1, 2026 • Contact: api-guild@abctech-
+chennai.example
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 56 of 61
+43.1 Purpose and Scope
+This policy sets REST/GraphQL design standards, versioning, authentication, rate limiting, and
+deprecation rules for internal and external APIs built or consumed by ABC Technologies Pvt. Ltd. It
+applies to all backend, frontend, mobile, and integration engineers.
+43.2 API Design, Security, and Lifecycle Standards
+ABC Technologies follows an API-First Design approach: every endpoint must be specified in an
+OpenAPI 3.1 (Swagger) contract and reviewed before backend implementation begins.
+API Dimension Mandatory Engineering Specification
+URL & Versioning URI path versioning using plural nouns in kebab-case: /api/v1/customer-
+invoices/{id}; JSON payloads in camelCase.
+Authentication &
+AuthZ
+OAuth 2.1 / OpenID Connect with short-lived JWTs (15-min expiry) or mTLS for B2B
+service integrations; HTTPS/TLS 1.3 mandatory.
+Rate Limiting &
+Resilience
+Default gateway limit: 100 requests/minute per API client (HTTP 429 with Retry-
+After header); idempotency keys required on POST payment/order endpoints.
+Error Formatting Standardized RFC 9457 (Problem Details for HTTP APIs) JSON error responses
+without exposing stack traces.
+43.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Validate all incoming request payloads against strict JSON schemas,
+implement pagination (cursor-based for large datasets, max page size 100), and avoid breaking
+changes within an active major version (v1).
+Manager Responsibilities: Ensure OpenAPI specs are published to the internal Developer Portal
+before frontend integration starts and enforce deprecation timelines.
+Workflow (Breaking Change & Version Deprecation): When a breaking contract change is
+unavoidable, the team publishes /api/v2/..., marks v1 endpoints with standard Deprecation
+and Sunset HTTP headers, notifies all consuming teams/clients at least 90 calendar days in
+advance, and monitors traffic until v1 usage drops to zero before retirement.
+Rules & Restrictions: Passing API keys, bearer tokens, or PII in URL query parameters (e.g., ?
+api_key=...) is strictly forbidden because query strings are logged by web servers and proxies.
+43.4 Practical Example & FAQ
+Practical Example: A squad updates the User Profile API to split fullName into firstName and
+lastName. Because removing fullName would break existing mobile apps, they retain fullName in v1
+as a deprecated field and introduce the new schema under /api/v2/users.
+FAQ — Where can engineers browse existing internal microservices APIs? All live OpenAPI 3.1
+specifications and sandbox test consoles are hosted at api-portal.abctech-chennai.example.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 57 of 61
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 44 • Policy Code: ABC-POL-044
+Chapter 44: Artificial Intelligence Usage Policy
+Owner: AI Governance Council & CISO • Effective: January 1, 2026 • Contact: ai-governance@abctech-
+chennai.example
+44.1 Purpose and Scope
+This policy governs the safe, ethical, and legally compliant use of Generative AI coding assistants, Large
+Language Models (LLMs), and automated AI tools at ABC Technologies Pvt. Ltd. It applies to all 250
+employees, contractors, and interns across all departments.
+44.2 Approved Enterprise AI Tools and Data Guardrails
+ABC Technologies encourages responsible AI adoption to accelerate productivity, provided zero corporate
+intellectual property or client data is exposed to public model training.
+AI Tool Tier Approved Platform Permitted Data & Governance Conditions
+Enterprise Coding AI GitHub Copilot Business (Zero-
+Data-Retention enabled)
+Permitted for Internal and Confidential
+codebases; human developer must review every
+line before commit.
+Enterprise Chat & RAG ABC-Nexus AI & Azure OpenAI
+Enterprise Tenant
+Permitted for summarization, drafting, and policy
+Q&A up to Confidential level; prompts are
+isolated and never train public models.
+Public Consumer AI
+Tools
+Free/Personal ChatGPT, Claude,
+Gemini, Midjourney web
+Strictly prohibited for any company code,
+client data, emails, or internal documents;
+allowed only for generic public syntax questions.
+44.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Verify all AI-generated code, SQL queries, and text for hallucinations,
+security flaws, or license conflicts; retain full accountability for any commit or deliverable created with
+AI assistance; and disclose AI usage in client deliverables where contractually required.
+Manager Responsibilities: Ensure peer code reviewers scrutinize AI-assisted PRs with the same
+rigor as human-written code and report shadow AI tool usage.
+Workflow (Onboarding a New AI Tool or Model): Any team proposing a new AI SaaS tool, API
+model, or agent framework must submit an AI Risk Assessment Form to ai-governance@abctech-
+chennai.example. InfoSec, Legal, and the AI Governance Council evaluate data residency, zero-
+retention guarantees, and copyright indemnity within 7 working days before licensing.
+Rules & Restrictions: Entering Restricted data (employee PAN/Aadhaar, salaries, credentials, or
+client production PII) into any external LLM prompt—even enterprise tenants—is strictly forbidden.
+Autonomous AI agents may never execute production deployments or financial transactions without
+human-in-the-loop approval.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 58 of 61
+44.4 Practical Example & FAQ
+Practical Example: A QA Engineer uses GitHub Copilot Business to generate Playwright page-object
+boilerplate, reviews the selectors manually, runs the test suite locally, and commits the verified code under
+his own name.
+FAQ — Who owns the copyright to software code generated using approved enterprise AI tools at
+ABC Technologies? Under corporate IP agreements and enterprise license terms, all verified outputs
+integrated into ABC Technologies repositories belong solely to ABC Technologies Pvt. Ltd.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 45 • Policy Code: ABC-POL-045
+Chapter 45: RAG-Based Company Knowledge Management
+Owner: AI & Knowledge Engineering Practice • Effective: January 1, 2026 • Contact: nexus-kb@abctech-
+chennai.example
+45.1 Purpose and Scope
+This policy establishes authoring, metadata tagging, chunking-friendly formatting, access-control trimming,
+and verification standards for ABC-Nexus, the Retrieval-Augmented Generation (RAG) corporate
+knowledge platform of ABC Technologies Pvt. Ltd. It applies to all content owners, engineers, and
+employees querying or contributing to internal knowledge bases.
+45.2 ABC-Nexus RAG Architecture and Document Hygiene
+ABC-Nexus indexes verified handbooks, SOPs, Architecture Decision Records (ADRs), and runbooks so
+all 250 employees can retrieve cited answers in seconds. To prevent retrieval hallucinations and stale
+context, every indexed document must follow strict structural standards:
+RAG Governance Pillar Mandatory Technical & Editorial Requirement
+Chunk-Ready
+Structure
+Use descriptive hierarchical headings (H1/H2/H3), self-contained paragraphs (≤120
+words), explicit policy codes, and structured tables rather than embedded text inside
+images.
+Mandatory Metadata
+Header
+Every indexed file must declare Doc-ID, Owner-Dept, Effective-Date, Review-
+Cycle, and Classification-Level.
+Permission-Aware
+Retrieval
+Vector embeddings inherit Entra ID RBAC permissions; users only retrieve chunks
+from documents they are authorized to view (e.g., Finance Restricted docs are
+excluded from general queries).
+Citation & Confidence
+Rule
+ABC-Nexus must display exact source document titles, chapter numbers, and
+page/section citations; if similarity confidence falls below 0.78, the system must
+abstain rather than guess.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 59 of 61
+45.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Verify cited source excerpts when making compliance or financial
+decisions, flag outdated or contradictory answers using the Report Stale Answer button in ABC-Nexus,
+and avoid creating duplicate copies of official policies on personal drives.
+Manager Responsibilities: Designate a Departmental Knowledge Champion in each of the 8
+departments to review and certify indexed SOPs every 6 months.
+Workflow (Knowledge Ingestion & Deprecation): (1) Author drafts/updates SOP in
+Confluence/SharePoint with required metadata; (2) Departmental Knowledge Champion approves
+content accuracy within 3 working days; (3) Automated ingestion pipeline chunks, embeds, and
+indexes the document nightly at 2:00 AM IST; (4) Superseded versions are archived with Status:
+Deprecated so they are purged from active vector search.
+Rules & Restrictions: Unverified draft notes, raw chat transcripts, and Restricted PII records must
+never be tagged for global ABC-Nexus indexing.
+45.4 Practical Example & FAQ
+Practical Example: A newly promoted Team Lead asks ABC-Nexus: "How many days of Comp-Off does
+an L3 engineer earn for working 7 hours on Sunday, and when does it expire?" ABC-Nexus retrieves the
+exact chunk from Chapter 14 (ABC-POL-014) and cites: 1.0 full day Comp-Off, valid for 60 calendar
+days.
+FAQ — How quickly do policy updates appear in ABC-Nexus search results? Approved document
+updates are re-indexed during the nightly 2:00 AM IST batch pipeline (or within 15 minutes for urgent
+security advisories).
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 46 • Policy Code: ABC-POL-046
+Chapter 46: IT Support and Incident Management
+Owner: IT Infrastructure Manager (IT Support) • Effective: January 1, 2026 • Contact: it-servicedesk@abctech-
+chennai.example
+46.1 Purpose and Scope
+This policy defines internal IT helpdesk contact channels, ticket priority tiers, resolution SLAs, and major
+outage escalation procedures at ABC Technologies Pvt. Ltd. It applies to all 250 employees and the 18-
+member IT Support department in Chennai.
+46.2 Internal IT Service Desk Contacts and SLA Matrix
+Employees can reach the internal IT Service Desk (located on the 3rd Floor, Bay B, Taramani IT Park) via
+the portal (helpdesk.abctech-chennai.example), email (it-servicedesk@abctech-
+chennai.example), or extension #9900 (+91-44-4812-9900) from 8:00 AM to 10:00 PM IST.
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 60 of 61
+Ticket Priority Incident / Request Scope Response SLA Resolution SLA
+S1 — Critical Office-wide network/Wi-Fi down,
+VPN outage, or production build
+server down.
+15 minutes 2 hours
+S2 — High Single employee laptop crash, MFA
+lockout, or broken build environment
+halting work.
+30 minutes 4 business hours
+S3 — Medium Standard software installation,
+monitor replacement, or shared
+mailbox access.
+2 business hours 1 business day
+S4 — Low Accessory request (mouse/headset),
+informational query, or non-urgent
+upgrade.
+4 business hours 3 business days
+46.3 Responsibilities, Workflow, and Restrictions
+Employee Responsibilities: Log a formal ticket for every IT issue (avoiding undocumented walk-up
+favors), attach error screenshots, and confirm ticket resolution within 48 hours.
+Manager Responsibilities: Approve software license requests within 1 business day and notify IT
+Support 4 days ahead of new-hire or exit dates.
+Workflow (Major S1 Internal Outage): (1) Monitoring alert or S1 ticket triggers; (2) IT Support Lead
+declares Major Incident within 15 minutes and posts status banner on intranet/SMS; (3) Hot-swap
+loaner laptops issued within 30 minutes for S2 hardware failures; (4) Post-incident RCA published
+within 48 hours for all S1 outages.
+Rules & Restrictions: Employees may not unplug network patch cables, connect personal
+routers/switches to office Ethernet ports, or bypass IT ticketing for paid software subscriptions.
+46.4 Practical Example & FAQ
+Practical Example: At 10:15 AM, a Senior Developer's laptop SSD fails suddenly. She calls extension
+#9900 from a colleague's phone; IT Support logs an S2 ticket and issues an imaged hot-swap loaner
+laptop by 11:00 AM so she resumes work from OneDrive/GitHub with under 1 hour of downtime.
+FAQ — How do employees request paid software licenses (e.g., Figma, JetBrains, Postman Pro)?
+Submit a Software License Request in the IT Service Desk portal; once the Reporting Manager approves
+cost-center allocation, IT provisions the license within 1 business day.
+ABC TECHNOLOGIES PVT. LTD. • EMPLOYEE HANDBOOK Chapter 47 • Policy Code: ABC-POL-047
+Chapter 47: Business Continuity and Disaster Recovery
+Owner: COO, CISO & IT Infrastructure • Effective: January 1, 2026 • Contact: bcdr-command@abctech-
+chennai.example
+47.1 Purpose and Scope
+ABC Technologies Pvt. Ltd. • Employee Handbook (ABC-HR-HB-2026-V4.0) • Illustrative Sample Document Page 61 of 61
