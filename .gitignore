@@ -267,12 +267,3 @@ qdrant_storage/
 .DS_Store
 Thumbs.db
 
-# ---------------------------
-# note# Virtual environment
-self-hosted-rag/venv/
-
-# Personal notes
-self-hosted-rag/note.txt
-
-# Inner project README
-self-hosted-rag/README.md
