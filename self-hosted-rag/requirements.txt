@@ -2,7 +2,7 @@
 pypdf
 python-docx
 pymupdf
-tabula
+tabula-py
 pandas
 # recursive chunking
 langchain-text-splitters
