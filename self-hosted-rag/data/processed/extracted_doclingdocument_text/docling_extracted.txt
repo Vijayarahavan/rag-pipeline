@@ -1,0 +1,33 @@
+ABC Technologies Pvt. Ltd. (Chennai, India) · Sample PDF for Testing Text, Table, and Diagram Extraction · Illustrative Sample
+ABC Technologies Pvt. Ltd. (fictional sample company for illustrative and RAG testing purposes) provides software development, technical support, and document management services from Chennai, Tamil Nadu, India. The company uses an internal knowledge system (ABC-Nexus) to help employees find accurate information from company documents.
+Full-time employees are eligible for 12 casual leave days per calendar year alongside 15 privilege leave days after confirmation. Leave requests must be submitted to the reporting manager for approval in the HRIS portal.
+For document access issues, employees should contact the IT Support Department ( itservicedesk@abctech-chennai.example ). The standard support window is Monday to Friday, 9:00 AM to 6:00 PM IST.
+ABC Technologies Pvt. Ltd. operates with approximately 250 employees across eight departments in Chennai: Human Resources, Software Development, Testing, IT Support, Finance, Sales, Marketing, and Operations.
+New hires join on scheduled Monday induction cohorts at the Chennai headquarters. HR and IT Support coordinate account setup, asset tagging, and compliance orientation.
+All new full-time employees serve a 6-month probation period with formal review gates at Day 90 and Day 165.
+Daily attendance is logged via biometric turnstiles at the office or geo-tagged check-in during approved remote work. The attendance cycle runs from the 21st of the prior month to the 20th of the current month.
+Employees must reconcile missed punches before the 21st monthly cutoff so payroll processing on the last working day remains accurate.
+Employees receive 12 annual casual leave days (non-carry-forward) and 15 annual privilege leave days (accrued monthly, usable after confirmation, up to 30 days carry-forward).
+If a manager does not act on a leave request within 3 working days, the HRIS portal escalates it automatically to the department head.
+Confirmed full-time employees in eligible roles may work from home up to 8 days per month (maximum 2 days per week), with Tuesday and Thursday designated as in-office anchor days.
+Weekend or holiday work requires written pre-approval from the reporting manager and is compensated via Compensatory Off (Comp-Off) for eligible Bands L1-L4.
+Employees must submit Comp-Off credit claims within 5 working days of completing pre-approved weekend or holiday work.
+All employees must uphold honesty, respect, anti-bribery rules, and conflict-of-interest disclosures. Gifts above INR 2,500 in value must be declined or surrendered to HR within 48 hours.
+ABC Technologies maintains zero tolerance for harassment or discrimination and operates a 5-member Internal Committee (IC) under POSH guidelines reachable at ic-posh@abctech-chennai.example .
+Reasonable accommodations for persons with disabilities are coordinated through inclusion@abctech-chennai.example within 5 working days.
+Workplace grievances follow a three-tier resolution path (Reporting Manager  →  Department Head & HR → Grievance Redressal Committee) with 3, 5, and 7 working-day SLAs respectively.
+Annual performance appraisals run from January 5 to February 15 on a 1-to-5 rating scale, with approved merit increments effective April 1.
+Salaries are disbursed on the last working day of each month. Basic salary is 40% of Fixed CTC, and HRA is 50% of Basic salary.
+Official travel claims must be submitted within 10 working days of return and are reimbursed within 7 working days of finance audit. Employees target 40 learning hours per year.
+Internal Job Postings (IJPs) remain open for at least 7 calendar days; confirmed employees with 12+ months in role have a maximum 30-day release window upon selection.
+Confirmed full-time employees serve a 60-day notice period (30 days during probation). Full and Final (FnF) settlement is completed within 30 calendar days of the last working day.
+All company laptops and test devices are tracked in the CMDB with asset tags. Developer/QA laptops have a standard 36-month lifecycle, while corporate laptops have a 48-month lifecycle.
+Corporate email ( @abctech-chennai.example ) and network traffic are protected by phishing filters and Data Loss Prevention (DLP) rules. Auto-forwarding work emails to personal accounts is prohibited.
+Security incidents must be reported immediately to infosec@abctech-chennai.example . Real production customer PII is prohibited in development and testing environments.
+Code changes follow trunk-based development with protected main branches requiring at least 2 approvals, passing CI checks, 85% unit test coverage, and SonarQube quality gate clearance.
+Agile Scrum sprints run in 2-week cycles with daily stand-ups at 10:30 AM and weekly status reports on Fridays by 4:00 PM. Priority-1 client support tickets require a 15-minute response SLA.
+Developers have zero standing write/admin access to production databases; read-only debugging requires Just-In-Time (JIT) approval (up to 2 hours) with session recording, and schema changes use versioned migrations tested on Staging first.
+APIs follow OpenAPI 3.1 contracts, TLS 1.3, rate limiting, and 90-day deprecation notices for breaking changes. Employees may use approved enterprise AI tools without pasting Restricted data or using public consumer AI tools for company/client data.
+ABC-Nexus indexes structured, permission-aware documents with source citations and abstains when confidence is below 0.78.
+Critical S1 IT incidents target a 15-minute response and 2-hour resolution via itservicedesk@abctech-chennai.example or extension #9900 .
+Business Continuity and Disaster Recovery (BCDR) plans cover Chennai monsoon/cyclone contingencies and cloud failover, while fire evacuation assembly is at North Courtyard Zone B. Policy exceptions require formal written approval and annual review every November.

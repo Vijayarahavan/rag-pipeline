@@ -1,9 +1,12 @@
 # Document Loading
 pypdf
 python-docx
+
 pymupdf
 tabula-py
 pandas
+
+docling
 # recursive chunking
 langchain-text-splitters
 # Embeddings
