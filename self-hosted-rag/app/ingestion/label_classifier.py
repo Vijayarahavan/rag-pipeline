@@ -49,3 +49,5 @@ def classify_document_elements(doc):
     grouped_elements["captions"] = captions
 
     return grouped_elements
+
+

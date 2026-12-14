@@ -240,3 +240,5 @@ Local LLM (Ollama)
     v
 Final Answer
 ```
+vlm:
+ollama pull gemma3:4b

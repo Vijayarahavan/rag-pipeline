@@ -1,7 +1,6 @@
-from pathlib import Path
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-def chunk_and_generate_embeddings(cleaned_text, chunks_file):
+def chunk_and_generate_embeddings(cleaned_text):
 
     # Initialize recursive text splitter
     text_splitter = RecursiveCharacterTextSplitter(
@@ -15,12 +14,12 @@ def chunk_and_generate_embeddings(cleaned_text, chunks_file):
     # Split text into chunks 
     chunks = text_splitter.split_text(cleaned_text)
 
-    # Save chunks into a text file
-    with open(chunks_file, "w", encoding="utf-8") as file:
-        for index, chunk in enumerate(chunks, start=1):
-            file.write(f"Chunk {index}:\n")
-            file.write(chunk)
-            file.write("\n\n")
+    # # Save chunks into a text file
+    # with open(chunks_file, "w", encoding="utf-8") as file:
+    #     for index, chunk in enumerate(chunks, start=1):
+    #         file.write(f"Chunk {index}:\n")
+    #         file.write(chunk)
+    #         file.write("\n\n")
 
     return chunks
 
