@@ -63,5 +63,11 @@ def generate_image_description(processed_images):
             "image_path": image_path,
             "description": description
         })
-
-    return image_descriptions
+    # Combine image index, page, and description into a single text
+    complete_image_descriptions = "\n\n".join(
+        f"Image {item['image_index']}:\n"
+        f"Page: {item['page']}\n"
+        f"Description: {item['description']}"
+        for item in image_descriptions
+    )
+    return complete_image_descriptions

@@ -83,8 +83,8 @@ def hybrid_search(question, top_k=5):
         retrieved_chunks.append({
             "text": point.payload["text"],
             "source": point.payload["source"],
-            "chunk_index": point.payload["chunk_index"],
-            "score": point.score
+            "content_type": point.payload["content_type"],
+            "chunk_index": point.payload["chunk_index"]
         })
 
     return retrieved_chunks

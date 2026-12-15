@@ -1,13 +1,10 @@
-import os
-from pathlib import Path
-from app.ingestion.document_loader import load_document
-from app.ingestion.text_cleaner import clean_text
-from app.ingestion.recursive_chunking import chunk_and_generate_embeddings
-from app.embeddings.bge_m3_embedding import generate_embeddings
-from app.vectorstore.vector_storage import store_embeddings
+from app.ingestion.docling_loader import load_document
+from app.ingestion.label_classifier import classify_document_elements
+from app.ingestion.document_processor import process_document
 from app.vectorstore.collection_manager import create_collection
+from app.vectorstore.ingestion_storage import store_document_embeddings
 from dotenv import load_dotenv
-
+import os
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parents[1]
@@ -15,68 +12,50 @@ BASE_DIR = Path(__file__).resolve().parents[1]
 load_dotenv(BASE_DIR / ".env")
 
 # Input PDF file
-file_path = BASE_DIR / "data" / "documents" / os.getenv("PDF_FILE")
+source_file = BASE_DIR / "data" / "documents" / os.getenv("PDF_FILE")
 
-# Chunks file
-chunks_file = BASE_DIR / "data" / "processed" / "chunks" / os.getenv("CHUNKS_FILE")
+def main(source_file):
 
-def process_document():
-
-    try:
-        # Step 1: Extract text from document
-        extracted_text = load_document(file_path)
-
-        # Step 2: Save extracted text
-        extracted_folder = Path("data/processed/extracted_text")
-        extracted_folder.mkdir(parents=True, exist_ok=True)
-
-        #  Define output file
-        extracted_file = extracted_folder / f"{file_path.stem}.txt"
-
-        #  Write extracted text using with open()
-        with open(extracted_file, "w", encoding="utf-8") as file:
-            file.write(extracted_text)
-
-        print(f"Extracted text saved: {extracted_file}")
-         # Step 3: Clean extracted text
-        cleaned_text = clean_text(extracted_text)
-
-        # Step 4: Save cleaned text
-        cleaned_folder = Path("data/processed/cleaned_text")
-        cleaned_folder.mkdir(parents=True, exist_ok=True)
-    
-        # Define output file
-        cleaned_file = cleaned_folder / f"{file_path.stem}.txt"
-
-        # Write cleaned text using with open()
-        with open(cleaned_file, "w", encoding="utf-8") as file:
-            file.write(cleaned_text)
-
-        print(f"cleaned text saved: {cleaned_file}")
-
-        print("Document processing completed successfully!")
-        return cleaned_text
-    except (ValueError, FileNotFoundError) as e:
-        print(f"Document processing failed: {e}")
-def main():
-    cleaned_text=process_document()
-    chunks = chunk_and_generate_embeddings(
-        cleaned_text,
-        chunks_file
-    )
-    # Generate dense and sparse embeddings
-    dense_embeddings, sparse_embeddings = generate_embeddings(chunks)
-
-    # Create collection
+    # Step 1: Create Qdrant collection
     create_collection()
-    
-    # Store embeddings in Qdrant
-    store_embeddings(
-        chunks=chunks,
-        dense_embeddings=dense_embeddings,
-        sparse_embeddings=sparse_embeddings,
-        source_file=file_path.name
-    )
 
+    # Step 2: Load document
+    doc = load_document(source_file)
+
+    # Step 3: Classify elements
+    grouped_elements = classify_document_elements(doc)
+    
+    print("Image Extraction Debugging")
+    print("Total image elements:", len(grouped_elements["images"]))
+
+    for item in grouped_elements["images"]:
+        image_data = item.get_image(doc)
+        print(item.self_ref, image_data is not None)
+        
+    # Step 4: Extract, process, chunk and generate embeddings
+    extracted_data = process_document(doc, grouped_elements)
+
+    # Step 5: Store all embeddings in Qdrant
+    store_document_embeddings(extracted_data, source_file)
+ 
+    print("Ingestion pipeline completed")
 if __name__ == "__main__":
-    main()
+    main(source_file)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

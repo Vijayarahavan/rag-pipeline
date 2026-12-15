@@ -1,14 +1,7 @@
 
-from qdrant_client.models import (
-    Distance,
-    VectorParams,
-    SparseVectorParams
-)
+from qdrant_client.models import (Distance,VectorParams,SparseVectorParams)
 
-from app.vectorstore.qdrant_client import (
-    client,
-    COLLECTION_NAME_INGESTION
-)
+from app.vectorstore.qdrant_client import (client,COLLECTION_NAME_INGESTION)
 
 
 def create_collection():

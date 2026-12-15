@@ -38,6 +38,7 @@ def run_rag_pipeline():
             context = "\n\n".join(
                 [
                     f"Source: {result['source']}\n"
+                    f"Content Type: {result['content_type']}\n"
                     f"Content: {result['text']}"
                     for result in retrieved_results
                 ]

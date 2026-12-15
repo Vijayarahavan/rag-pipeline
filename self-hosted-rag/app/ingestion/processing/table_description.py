@@ -55,4 +55,7 @@ def generate_table_description(processed_tables):
             "description": description
         })
 
-    return table_descriptions
+    # Combine table index and descriptions into a single text
+    complete_table_descriptions = "\n\n".join(f"Table {item['table_index']}:\n{item['description']}"for item in table_descriptions)
+
+    return complete_table_descriptions

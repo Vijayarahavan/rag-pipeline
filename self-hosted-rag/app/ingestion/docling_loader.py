@@ -1,9 +1,21 @@
+from docling.datamodel.base_models import InputFormat
+from docling.datamodel.pipeline_options import PdfPipelineOptions
+from docling.document_converter import DocumentConverter, PdfFormatOption
 
-from docling.document_converter import DocumentConverter
+def load_document(source_file):
 
-def load_document(file_path):
-    converter = DocumentConverter()
+    pipeline_options = PdfPipelineOptions()
+    pipeline_options.generate_picture_images = True
+    pipeline_options.images_scale = 2.0
 
-    result = converter.convert(file_path)
+    converter = DocumentConverter(
+        format_options={
+            InputFormat.PDF: PdfFormatOption(
+                pipeline_options=pipeline_options
+            )
+        }
+    )
+
+    result = converter.convert(source_file)
 
     return result.document
