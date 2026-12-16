@@ -7,7 +7,7 @@ def load_document(source_file):
     pipeline_options = PdfPipelineOptions()
     pipeline_options.generate_picture_images = True
     pipeline_options.images_scale = 2.0
-
+    pipeline_options.do_formula_enrichment = True
     converter = DocumentConverter(
         format_options={
             InputFormat.PDF: PdfFormatOption(

@@ -3,7 +3,6 @@ import os
 from dotenv import load_dotenv
 from pathlib import Path
 
-
 BASE_DIR = Path(__file__).resolve().parents[3]
 
 load_dotenv(BASE_DIR / ".env")
@@ -21,26 +20,43 @@ def generate_table_description(processed_tables):
     for table in processed_tables:
 
         table_index = table["table_index"]
+        page = table.get("page")
         table_input = table["table_input"]
-
+        print("table_index:",table_index)
         prompt = f"""
-                    You are a helpful company document assistant.
+                Describe what this table represents.
+                Identify its columns and purpose.
+                Do not reproduce the rows or values.
+                Do not invent information.
 
-                    Analyze the provided table and generate a clear description.
+                Table:
+                {table_input}
+                """
+        # prompt = f"""
+        #         You are a table data extraction assistant.
 
-                    Explain:
-                    1. What the table is about.
-                    2. What information its columns contain.
-                    3. Important values and relationships.
+        #         Analyze the provided table and describe ALL its contents.
 
-                    Use only the information available in the table.
-                    Do not invent or assume any information.
+        #         Requirements:
 
-                    Table:
-                    {table_input}
+        #         1. Explain what the table is about.
+        #         2. Include every column name.
+        #         3. Include every row and every cell value.
+        #         4. Preserve all numbers, names, dates, amounts, units, symbols, and text exactly as shown.
+        #         5. Maintain the original row and column order.
+        #         6. Do not skip, summarize, shorten, or combine any rows.
+        #         7. Do not omit repeated values.
+        #         8. Represent empty cells as "Empty".
+        #         9. Do not calculate, modify, or assume any values.
+        #         10. If the table is large, continue including all remaining rows until the entire table is covered.
 
-                    Table Description:
-                    """
+        #         The output must contain the complete table data, not just a general description.
+
+        #         Table:
+        #         {table_input}
+
+        #         Complete Table Description:
+        #         """
 
         response = ollama.generate(
             model=MODEL_NAME,
@@ -52,10 +68,18 @@ def generate_table_description(processed_tables):
 
         table_descriptions.append({
             "table_index": table_index,
+            "page": page,
+            "table_input":table_input ,
             "description": description
         })
 
-    # Combine table index and descriptions into a single text
-    complete_table_descriptions = "\n\n".join(f"Table {item['table_index']}:\n{item['description']}"for item in table_descriptions)
+    # Combine table index, page number, and descriptions
+    complete_table_descriptions = "\n\n".join(
+        f"Table {item['table_index']}:\n"
+        f"Page Number: {item['page']}\n"
+        f"Table Input: {item['table_input']}\n"
+        f"Description: {item['description']}"
+        for item in table_descriptions
+    )
 
     return complete_table_descriptions

@@ -17,3 +17,6 @@ qdrant-client
 ollama
 # env
 python-dotenv
+
+# Hugging Face Xet Storage Support
+hf_xet

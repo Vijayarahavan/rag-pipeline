@@ -15,6 +15,11 @@ def extract_table_elements(grouped_elements, doc):
         if not table_markdown or not table_markdown.strip():
             continue
 
+        # Get table page number
+        page_no = None
+        if item.prov:
+            page_no = item.prov[0].page_no
+
         table_caption = None
 
         # Get table child references
@@ -34,6 +39,7 @@ def extract_table_elements(grouped_elements, doc):
 
         extracted_tables.append({
             "table_index": index,
+            "page": page_no,
             "label": item.label.value,
             "caption": table_caption,
             "content": table_markdown.strip()
