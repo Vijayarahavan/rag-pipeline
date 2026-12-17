@@ -28,8 +28,8 @@ def process_document(doc, grouped_elements):
 
     extracted_data["text"] = extract_text_elements(grouped_elements)
     print("1. Text elements extracted:", len(extracted_data["text"]))
-    print("extracted text")
-    print(extracted_data["text"])
+    # print("extracted text")
+    # print(extracted_data["text"])
     # Text Processing
     print("\n========== TEXT PROCESSING ==========")
 
@@ -95,8 +95,8 @@ def process_document(doc, grouped_elements):
         extracted_data["processed_tables"]
     )
 
-    print("table_descriptions")
-    print(extracted_data["table_descriptions"])
+    # print("table_descriptions")
+    # print(extracted_data["table_descriptions"])
     print("3. Table descriptions generated")
 
 
@@ -157,8 +157,8 @@ def process_document(doc, grouped_elements):
     print("\n========== FORM PROCESSING ==========")
 
     extracted_data["complete_forms"] = process_form_elements(extracted_data["forms"])
-    print("Complete Form")
-    print(extracted_data["complete_forms"])
+    # print("Complete Form")
+    # print(extracted_data["complete_forms"])
 
     print("2. Form content processed")
 
@@ -198,81 +198,81 @@ def process_document(doc, grouped_elements):
     
 
 
-    # # #                                   Images
+    #                                   Images
  
 
-    # # Image Extraction
-    # print("\n========== IMAGE EXTRACTION ==========")
+    # Image Extraction
+    print("\n========== IMAGE EXTRACTION ==========")
 
-    # extracted_data["images"] = extract_image_elements(grouped_elements, doc)
-    # print("1. Images extracted:", len(extracted_data["images"]))
+    extracted_data["images"] = extract_image_elements(grouped_elements, doc)
+    print("1. Images extracted:", len(extracted_data["images"]))
     
 
-    # # Image Processing
-    # print("\n========== IMAGE PROCESSING ==========")
+    # Image Processing
+    print("\n========== IMAGE PROCESSING ==========")
 
-    # extracted_data["processed_images"] = process_image_elements(
-    #     extracted_data["images"]
-    # )
-    # print("2. Images prepared for VLM:", len(extracted_data["processed_images"]))
-
-
-    # # Image Description Generation
-    # print("\n========== IMAGE DESCRIPTION GENERATION ==========")
-
-    # if extracted_data["processed_images"]:
-    #     extracted_data["image_descriptions"] = generate_image_description(extracted_data["processed_images"])
-
-    #     print("3. Image descriptions generated")
-    #     print("Image_descriptions")
-    #     print(extracted_data["image_descriptions"])
-    # else:
-    #     extracted_data["image_descriptions"] = ""
-    #     print("No images available for VLM processing.")
+    extracted_data["processed_images"] = process_image_elements(
+        extracted_data["images"]
+    )
+    print("2. Images prepared for VLM:", len(extracted_data["processed_images"]))
 
 
-    # # Image Chunking
-    # print("\n========== IMAGE CHUNKING ==========")
+    # Image Description Generation
+    print("\n========== IMAGE DESCRIPTION GENERATION ==========")
 
-    # image_descriptions = extracted_data["image_descriptions"]
+    if extracted_data["processed_images"]:
+        extracted_data["image_descriptions"] = generate_image_description(extracted_data["processed_images"])
 
-    # if image_descriptions and image_descriptions.strip():
+        print("3. Image descriptions generated")
+        # print("Image_descriptions")
+        # print(extracted_data["image_descriptions"])
+    else:
+        extracted_data["image_descriptions"] = ""
+        print("No images available for VLM processing.")
 
-    #     extracted_data["image_chunks"] = chunk_and_generate_embeddings(
-    #         image_descriptions
-    #     )
-    #     print("4. Total image chunks:", len(extracted_data["image_chunks"]))
 
-    #     # Embedding Generation
-    #     print("\n========== IMAGE EMBEDDING GENERATION ==========")
+    # Image Chunking
+    print("\n========== IMAGE CHUNKING ==========")
 
-    #     image_dense_embeddings, image_sparse_embeddings = generate_embeddings(
-    #         extracted_data["image_chunks"]
-    #     )
+    image_descriptions = extracted_data["image_descriptions"]
 
-    #     extracted_data["image_dense_embeddings"] = image_dense_embeddings
-    #     extracted_data["image_sparse_embeddings"] = image_sparse_embeddings
+    if image_descriptions and image_descriptions.strip():
 
-    #     print("5. Dense embeddings:", len(image_dense_embeddings))
-    #     print("6. Sparse embeddings:", len(image_sparse_embeddings))
-    #     print("Image embedding completed")
+        extracted_data["image_chunks"] = chunk_and_generate_embeddings(
+            image_descriptions
+        )
+        print("4. Total image chunks:", len(extracted_data["image_chunks"]))
 
-    # else:
-    #     extracted_data["image_chunks"] = []
-    #     extracted_data["image_dense_embeddings"] = []
-    #     extracted_data["image_sparse_embeddings"] = []
+        # Embedding Generation
+        print("\n========== IMAGE EMBEDDING GENERATION ==========")
 
-    #     print("No image content found. Skipping image embeddings.")
+        image_dense_embeddings, image_sparse_embeddings = generate_embeddings(
+            extracted_data["image_chunks"]
+        )
+
+        extracted_data["image_dense_embeddings"] = image_dense_embeddings
+        extracted_data["image_sparse_embeddings"] = image_sparse_embeddings
+
+        print("5. Dense embeddings:", len(image_dense_embeddings))
+        print("6. Sparse embeddings:", len(image_sparse_embeddings))
+        print("Image embedding completed")
+
+    else:
+        extracted_data["image_chunks"] = []
+        extracted_data["image_dense_embeddings"] = []
+        extracted_data["image_sparse_embeddings"] = []
+
+        print("No image content found. Skipping image embeddings.")
     
 
-    # #                                   Technical content    
-    # # Technical Content Extraction
+    #                                   Technical content    
+    # Technical Content Extraction
     print("\n========== TECHNICAL CONTENT EXTRACTION ==========")
 
     extracted_data["technical_content"] = extract_technical_content(grouped_elements)
     print("1. Technical elements extracted:", len(extracted_data["technical_content"]))
-    print("Extracted Technical content")
-    print(extracted_data["technical_content"])
+    # print("Extracted Technical content")
+    # print(extracted_data["technical_content"])
 
     # for item, level in doc.iterate_items():
 

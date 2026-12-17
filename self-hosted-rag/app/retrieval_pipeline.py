@@ -11,7 +11,7 @@ def run_rag_pipeline():
     while True:
 
         # Step 1: Get user question
-        question = input("\nEnter your question (or type 'exit'): ")
+        question = input("\nEnter your question (or type 'exit'): ").strip()
 
         if question.lower() == "exit":
             print("Exiting RAG chatbot...")
@@ -29,7 +29,7 @@ def run_rag_pipeline():
                 question,
                 top_k=5
             )
-
+            
             if not retrieved_results:
                 print("No relevant documents found.")
                 continue
@@ -43,6 +43,17 @@ def run_rag_pipeline():
                     for result in retrieved_results
                 ]
             )
+
+            # print("\n========== RETRIEVED CHUNKS ==========\n")
+
+            # for i, result in enumerate(retrieved_results, start=1):
+            #     print(f"Chunk {i}")
+            #     print(f"Source: {result['source']}")
+            #     print(f"Content Type: {result['content_type']}")
+            #     print(f"Content: {result['text']}")
+            #     print("-" * 80)
+
+            # print(f"\nTotal Retrieved Chunks: {len(retrieved_results)}")
 
             # Step 4: Generate answer using Local LLM
             print("\nGenerating answer...")
