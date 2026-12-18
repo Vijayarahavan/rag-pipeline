@@ -1,0 +1,295 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #faf9fd;
+  color: #292638;
+}
+
+.navbar {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid #eeeaf4;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+}
+
+.navbar h2 {
+  color: #6745a5;
+  font-size: 21px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #777181;
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+}
+
+.navbar a.active {
+  background: #f0eaff;
+  color: #6745a5;
+  font-weight: bold;
+}
+
+.page {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.page-heading h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.page-heading p {
+  color: #817d8b;
+  margin-bottom: 30px;
+}
+
+.upload-card,
+.documents-card,
+.suggestions {
+  background: white;
+  border: 1px solid #eeeaf4;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 25px;
+}
+
+.upload-card {
+  text-align: center;
+  border: 1px dashed #b9a6df;
+}
+
+.upload-icon,
+.sparkle {
+  font-size: 38px;
+  color: #7955c8;
+}
+
+.upload-card h3 {
+  margin-bottom: 8px;
+}
+
+.upload-card p {
+  color: #85808f;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.upload-button,
+.chat-input button {
+  background: #7955c8;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.documents-card h3 {
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eeeaf4;
+  font-size: 14px;
+}
+
+th {
+  color: #777181;
+  font-weight: 600;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pending {
+  background: #fff3d6;
+  color: #a16a00;
+}
+
+.processing {
+  background: #e5f0ff;
+  color: #2765b5;
+}
+
+.completed {
+  background: #e0f6e9;
+  color: #21834a;
+}
+
+.empty-message {
+  color: #898493;
+  text-align: center;
+  padding: 25px;
+}
+
+.chat-page {
+  max-width: 950px;
+  min-height: calc(100vh - 70px);
+  margin: auto;
+  padding: 45px 20px 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-heading {
+  text-align: center;
+  margin: 30px 0 35px;
+}
+
+.chat-heading h1 {
+  font-size: 29px;
+  margin: 12px 0;
+}
+
+.chat-heading p {
+  color: #85808f;
+  font-size: 15px;
+}
+
+.suggestions {
+  padding: 22px;
+}
+
+.suggestions h3 {
+  margin-top: 0;
+}
+
+.suggestions button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 13px;
+  background: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #4d4858;
+  font-size: 14px;
+}
+
+.suggestions button:hover {
+  background: #f5f0ff;
+}
+
+.chat-messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 10px 0 25px;
+}
+
+.message {
+  padding: 15px 18px;
+  border-radius: 12px;
+  max-width: 80%;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.message p {
+  margin: 0;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #eee7ff;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: white;
+  border: 1px solid #eeeaf4;
+}
+
+.source {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #eeeaf4;
+  color: #7955c8;
+  font-size: 12px;
+}
+
+.chat-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #e8e2f0;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+
+.chat-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 14px;
+}
+
+.chat-input button {
+  padding: 12px 17px;
+  font-size: 18px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 15px;
+  }
+
+  .navbar nav {
+    gap: 4px;
+  }
+
+  .navbar a {
+    font-size: 12px;
+    padding: 9px 6px;
+  }
+
+  .page {
+    margin-top: 25px;
+  }
+
+  .chat-heading h1 {
+    font-size: 23px;
+  }
+
+  th, td {
+    padding: 12px 8px;
+  }
+}
