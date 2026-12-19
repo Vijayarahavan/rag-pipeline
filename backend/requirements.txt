@@ -1,22 +1,49 @@
-# Document Loading
+# RAG 
+# PDF PROCESSING
 pypdf
+
+# WORD DOCUMENT PROCESSING
 python-docx
 
+# PDF TEXT & IMAGE EXTRACTION
 pymupdf
+
+# PDF TABLE EXTRACTION
 tabula-py
+
+# DATA PROCESSING
 pandas
 
+# DOCUMENT PROCESSING
 docling
+
 # recursive chunking
 langchain-text-splitters
+
 # Embeddings
 FlagEmbedding
+
 # vector db
 qdrant-client
+
 # Local LLM
 ollama
+
 # env
 python-dotenv
 
 # Hugging Face Xet Storage Support
 hf_xet
+
+# API
+# FASTAPI & SERVER
+fastapi
+uvicorn
+
+# DATABASE & ORM
+sqlalchemy
+psycopg2-binary
+
+# DATA VALIDATION
+pydantic
+
