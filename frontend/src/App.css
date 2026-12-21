@@ -293,3 +293,44 @@ th {
     padding: 12px 8px;
   }
 }
+
+
+/* new css */
+.error-message {
+  color: #b42318;
+  background: #fee4e2;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.success-message {
+  color: #067647;
+  background: #dcfae6;
+  padding: 10px;
+  margin-top: 12px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+
+.delete-button {
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.delete-button:hover {
+  background-color: #c62828;
+}
+
+.delete-button:active {
+  transform: scale(0.97);
+}

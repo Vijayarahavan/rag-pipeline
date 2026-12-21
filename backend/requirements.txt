@@ -39,10 +39,11 @@ hf_xet
 # FASTAPI & SERVER
 fastapi
 uvicorn
+python-multipart
 
 # DATABASE & ORM
 sqlalchemy
-psycopg2-binary
+psycopg[binary]
 
 # DATA VALIDATION
 pydantic

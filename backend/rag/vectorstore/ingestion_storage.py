@@ -1,5 +1,5 @@
 
-from app.vectorstore.vector_storage import store_embeddings
+from rag.vectorstore.vector_storage import store_embeddings
 
 
 def store_document_embeddings(extracted_data, source_file):

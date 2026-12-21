@@ -1,22 +1,22 @@
-from app.ingestion.extractors.text_extractor import extract_text_elements
-from app.ingestion.processing.text_processing import process_text_elements
+from rag.ingestion.extractors.text_extractor import extract_text_elements
+from rag.ingestion.processing.text_processing import process_text_elements
 
-from app.ingestion.extractors.form_extractor import extract_form_elements
-from app.ingestion.processing.form_processing import process_form_elements
+from rag.ingestion.extractors.form_extractor import extract_form_elements
+from rag.ingestion.processing.form_processing import process_form_elements
 
-from app.ingestion.extractors.table_extractor import extract_table_elements
-from app.ingestion.processing.table_processing import process_table_elements
-from app.ingestion.processing.table_description import generate_table_description
+from rag.ingestion.extractors.table_extractor import extract_table_elements
+from rag.ingestion.processing.table_processing import process_table_elements
+from rag.ingestion.processing.table_description import generate_table_description
 
-from app.ingestion.extractors.image_extractor import extract_image_elements
-from app.ingestion.processing.image_processing import process_image_elements
-from app.ingestion.processing.image_description import generate_image_description
+from rag.ingestion.extractors.image_extractor import extract_image_elements
+from rag.ingestion.processing.image_processing import process_image_elements
+from rag.ingestion.processing.image_description import generate_image_description
 
-from app.ingestion.extractors.technical_content_extractor import extract_technical_content
-from app.ingestion.processing.technical_content_processing import process_technical_content
+from rag.ingestion.extractors.technical_content_extractor import extract_technical_content
+from rag.ingestion.processing.technical_content_processing import process_technical_content
 
-from app.ingestion.recursive_chunking import chunk_and_generate_embeddings
-from app.embeddings.bge_m3_embedding import generate_embeddings
+from rag.ingestion.recursive_chunking import chunk_and_generate_embeddings
+from rag.embeddings.bge_m3_embedding import generate_embeddings
 def process_document(doc, grouped_elements):
 
     extracted_data = {}

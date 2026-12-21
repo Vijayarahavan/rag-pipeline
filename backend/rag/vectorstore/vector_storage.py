@@ -3,7 +3,7 @@ from uuid import uuid5, NAMESPACE_DNS
 
 from qdrant_client.models import PointStruct, SparseVector
 
-from app.vectorstore.qdrant_client import (
+from rag.vectorstore.qdrant_client import (
     client,
     COLLECTION_NAME_INGESTION
 )

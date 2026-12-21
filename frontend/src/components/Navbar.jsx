@@ -5,15 +5,9 @@ function Navbar() {
   return (
     <header className="navbar">
       <h2>RAG Assistant</h2>
-
       <nav>
-        <NavLink to="/" end>
-          Document Ingestion
-        </NavLink>
-
-        <NavLink to="/chatbot">
-          Chatbot
-        </NavLink>
+        <NavLink to="/" end>Document Ingestion</NavLink>
+        <NavLink to="/chatbot">Chatbot</NavLink>
       </nav>
     </header>
   );

@@ -1,18 +1,10 @@
-from app.ingestion.docling_loader import load_document
-from app.ingestion.label_classifier import classify_document_elements
-from app.ingestion.document_processor import process_document
-from app.vectorstore.collection_manager import create_collection
-from app.vectorstore.ingestion_storage import store_document_embeddings
-from dotenv import load_dotenv
-import os
-from pathlib import Path
+from rag.ingestion.docling_loader import load_document
+from rag.ingestion.label_classifier import classify_document_elements
+from rag.ingestion.document_processor import process_document
+from rag.vectorstore.collection_manager import create_collection
+from rag.vectorstore.ingestion_storage import store_document_embeddings
 
-BASE_DIR = Path(__file__).resolve().parents[1]
 
-load_dotenv(BASE_DIR / ".env")
-
-# Input PDF file
-source_file = BASE_DIR / "data" / "documents" / os.getenv("PDF_FILE")
 
 def main(source_file):
 
@@ -39,8 +31,7 @@ def main(source_file):
     store_document_embeddings(extracted_data, source_file)
  
     print("Ingestion pipeline completed")
-if __name__ == "__main__":
-    main(source_file)
+
 
 
 
