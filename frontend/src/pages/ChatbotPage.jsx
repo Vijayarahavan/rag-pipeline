@@ -1,87 +1,179 @@
-
-import { useState } from "react";
+import { useState, useEffect,useRef } from "react";
 
 function ChatbotPage() {
   const [question, setQuestion] = useState("");
   const [messages, setMessages] = useState([]);
+  const [files, setFiles] = useState([]);
+  const [selectedFile, setSelectedFile] = useState("");
+  const [loading, setLoading] = useState(false);
 
-  const suggestions = [
-    "Summarize the uploaded document.",
-    "Explain the table on page 5.",
-    "Find the key information in this PDF.",
-  ];
+  // Get uploaded documents
+  useEffect(() => {
+    const getDocuments = async () => {
+      try {
+        const response = await fetch(
+          "http://localhost:8000/documents/get"
+        );
 
-  const sendMessage = (text = question) => {
-    if (!text.trim()) return;
+        if (!response.ok) {
+          throw new Error("Failed to fetch documents");
+        }
 
-    setMessages((previous) => [
-      ...previous,
-      { role: "user", text },
-      {
-        role: "assistant",
-        text: "This is a demo response. Connect the FastAPI chat endpoint to get answers from your RAG pipeline.",
-        source: "Employee_Handbook.pdf - Page 2",
-      },
+        const data = await response.json();
+        setFiles(data);
+
+      } catch (error) {
+        console.error(error.message);
+      }
+    };
+
+    getDocuments();
+  }, []);
+  
+
+  const chatEndRef = useRef(null);
+
+useEffect(() => {
+  chatEndRef.current?.scrollIntoView({
+    behavior: "smooth",
+  });
+}, [messages, loading]);
+
+  // Send question to backend
+  const sendMessage = async () => {
+    if (!question.trim() || !selectedFile || loading) return;
+
+    const userQuestion = question;
+
+    setMessages((prev) => [
+      ...prev,
+      { role: "user", text: userQuestion },
     ]);
 
     setQuestion("");
+    setLoading(true);
+
+    try {
+      const response = await fetch(
+        "http://localhost:8000/chat/ask",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            filename: selectedFile,
+            question: userQuestion,
+          }),
+        }
+      );
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.detail || "Failed to get answer");
+      }
+
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: "assistant",
+          text: data.answer,
+        },
+      ]);
+
+    } catch (error) {
+      setMessages((prev) => [
+        ...prev,
+        {
+          role: "assistant",
+          text: error.message,
+        },
+      ]);
+
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
     <div className="chat-page">
+
+      {/* Heading */}
       <div className="chat-heading">
         <div className="sparkle">✦</div>
+
         <h1>Ask your documents anything</h1>
-        <p>Get answers from your uploaded documents using AI.</p>
+
+        <p>
+          Get answers from your uploaded documents using AI.
+        </p>
       </div>
 
-      {messages.length === 0 ? (
-        <div className="suggestions">
-          <h3>Suggested questions</h3>
+      {/* Chat messages */}
+     <div className="chat-messages">
 
-          {suggestions.map((item, index) => (
-            <button
-              key={index}
-              onClick={() => sendMessage(item)}
-            >
-              {item}
-            </button>
-          ))}
+      {messages.map((message, index) => (
+        <div
+          key={index}
+          className={`message ${message.role}`}
+        >
+          <p>{message.text}</p>
         </div>
-      ) : (
-        <div className="chat-messages">
-          {messages.map((message, index) => (
-            <div
-              key={index}
-              className={`message ${message.role}`}
-            >
-              <p>{message.text}</p>
+      ))}
 
-              {message.source && (
-                <div className="source">
-                  Source: {message.source}
-                </div>
-              )}
-            </div>
-          ))}
+      {loading && (
+        <div className="message assistant">
+          <p>Generating answer... Please wait.</p>
         </div>
       )}
 
+      {/* Auto scroll target */}
+      <div ref={chatEndRef} />
+
+    </div>
+
+      {/* Bottom input area */}
       <div className="chat-input">
+
+        {/* Document dropdown */}
+        <select
+          value={selectedFile}
+          onChange={(e) => setSelectedFile(e.target.value)}
+          disabled={loading}
+        >
+          <option value="">Select Document</option>
+
+          {files.map((file) => (
+            <option key={file.id} value={file.file_path}>
+              {file.filename}
+            </option>
+          ))}
+
+        </select>
+
+        {/* Question input */}
         <input
           type="text"
           placeholder="Ask your question..."
           value={question}
-          onChange={(event) => setQuestion(event.target.value)}
-          onKeyDown={(event) =>
-            event.key === "Enter" && sendMessage()
-          }
+          onChange={(e) => setQuestion(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") sendMessage();
+          }}
+          disabled={!selectedFile || loading}
         />
 
-        <button onClick={() => sendMessage()}>
+        {/* Send button */}
+        <button
+          onClick={sendMessage}
+          disabled={!selectedFile || loading || !question.trim()}
+        >
           ➤
         </button>
+
       </div>
+
     </div>
   );
 }

@@ -6,10 +6,10 @@ from rag.vectorstore.ingestion_storage import store_document_embeddings
 
 
 
-def main(source_file):
+def main(source_file,collection_name_ingestion):
 
     # Step 1: Create Qdrant collection
-    create_collection()
+    create_collection(collection_name_ingestion)
 
     # Step 2: Load document
     doc = load_document(source_file)
@@ -28,7 +28,7 @@ def main(source_file):
     extracted_data = process_document(doc, grouped_elements)
 
     # Step 5: Store all embeddings in Qdrant
-    store_document_embeddings(extracted_data, source_file)
+    store_document_embeddings(extracted_data, source_file,collection_name_ingestion)
  
     print("Ingestion pipeline completed")
 

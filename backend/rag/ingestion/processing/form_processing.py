@@ -1,4 +1,4 @@
-from app.ingestion.text_cleaner import clean_text
+from rag.ingestion.text_cleaner import clean_text
 
 
 def process_form_elements(extracted_forms):

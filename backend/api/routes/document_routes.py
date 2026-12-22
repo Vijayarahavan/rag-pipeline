@@ -1,4 +1,4 @@
-
+import re
 import os
 import shutil
 from pathlib import Path
@@ -13,6 +13,8 @@ from database.connection import get_db
 from database.models.document import Document
 from api.schemas.document_schema import DocumentResponse
 
+from qdrant_client.models import Filter
+from rag.vectorstore.qdrant_client import client
 from rag.ingestion_pipeline import main as run_ingestion
 
 router = APIRouter(prefix="/documents",tags=["Documents"])
@@ -76,9 +78,26 @@ async def upload_document(file: UploadFile = File(...),db: Session = Depends(get
             db.add(new_document)
 
         db.commit()
+        # Generate collection name from uploaded filename
+        collection_name = Path(file.filename).stem.lower()
+        collection_name = re.sub(r"[^a-z0-9_]+", "_", collection_name)
+        collection_name = collection_name.strip("_")
 
+        # Delete existing points if the same document is uploaded again
+        if existing_document:
+            print("Deleting old points...")
+
+            client.delete(
+                collection_name=collection_name,
+                points_selector=Filter(must=[]),wait=True
+            )
+
+            print("Old points deleted successfully")
+            print("Points after deletion:", client.get_collection(collection_name).points_count)
+        print("4. Ingestion started")
         # Run RAG ingestion pipeline
-        run_ingestion(file_path)
+        run_ingestion(file_path, collection_name)
+        print("5. Ingestion completed")
 
         return {"message": "Document uploaded and ingestion completed successfully"}
 

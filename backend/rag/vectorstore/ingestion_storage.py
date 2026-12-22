@@ -2,7 +2,7 @@
 from rag.vectorstore.vector_storage import store_embeddings
 
 
-def store_document_embeddings(extracted_data, source_file):
+def store_document_embeddings(extracted_data, source_file,collection_name_ingestion):
 
     content_categories = {
         "text": {
@@ -44,9 +44,10 @@ def store_document_embeddings(extracted_data, source_file):
             continue
 
         store_embeddings(
+            collection_name_ingestion,
             chunks=chunks,
             dense_embeddings=extracted_data[keys["dense"]],
             sparse_embeddings=extracted_data[keys["sparse"]],
             source_file=source_file,
-            content_type=content_type
-        )
+            content_type=content_type,
+            )

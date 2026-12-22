@@ -1,19 +1,19 @@
 
 from qdrant_client.models import (Distance,VectorParams,SparseVectorParams)
 
-from app.vectorstore.qdrant_client import (client,COLLECTION_NAME_INGESTION)
+from rag.vectorstore.qdrant_client import (client)
 
 
-def create_collection():
+def create_collection(collection_name_ingestion):
 
     # Check whether collection already exists
-    if client.collection_exists(COLLECTION_NAME_INGESTION):
-        print(f"Collection '{COLLECTION_NAME_INGESTION}' already exists.")
+    if client.collection_exists(collection_name_ingestion):
+        print(f"Collection '{collection_name_ingestion}' already exists.")
         return
 
     # Create collection
     client.create_collection(
-        collection_name=COLLECTION_NAME_INGESTION,
+        collection_name=collection_name_ingestion,
 
         # Dense vector configuration
         vectors_config={
@@ -29,5 +29,5 @@ def create_collection():
         }
     )
 
-    print(f"Collection '{COLLECTION_NAME_INGESTION}' created successfully.")
+    print(f"Collection '{collection_name_ingestion}' created successfully.")
 

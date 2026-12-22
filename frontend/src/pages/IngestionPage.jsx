@@ -52,7 +52,7 @@ function IngestionPage() {
           body: formData,
         }
       );
-
+      console.log("API response received");
       const data = await response.json();
 
       if (!response.ok) {

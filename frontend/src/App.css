@@ -334,3 +334,40 @@ th {
 .delete-button:active {
   transform: scale(0.97);
 }
+
+
+/* chatbot css */
+
+.chat-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-input select {
+  width: 220px;
+  height: 60px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+}
+
+.chat-input input {
+  flex: 1;
+  height: 60px;
+  padding: 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.chat-input button {
+  height: 60px;
+  width: 60px;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}

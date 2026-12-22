@@ -8,7 +8,7 @@ from qdrant_client.models import (
     Fusion
 )
 
-from app.vectorstore.qdrant_client import (client,COLLECTION_NAME_RETRIEVAL)
+from rag.vectorstore.qdrant_client import (client)
 
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -20,7 +20,7 @@ model = BGEM3FlagModel(
     use_fp16=False
 )
 
-def hybrid_search(question, top_k=5):
+def hybrid_search(question,collection_name_retrieval, top_k):
 
     # Generate query embeddings
     output = model.encode(
@@ -48,7 +48,7 @@ def hybrid_search(question, top_k=5):
 
     # Perform hybrid search with RRF
     results = client.query_points(
-        collection_name=COLLECTION_NAME_RETRIEVAL,
+        collection_name=collection_name_retrieval,
 
         prefetch=[
             # Dense vector search

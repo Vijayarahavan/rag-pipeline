@@ -5,11 +5,12 @@ from qdrant_client.models import PointStruct, SparseVector
 
 from rag.vectorstore.qdrant_client import (
     client,
-    COLLECTION_NAME_INGESTION
+    collection_name_ingestion
 )
 
 
 def store_embeddings(
+    collection_name_ingestion,    
     chunks,
     dense_embeddings,
     sparse_embeddings,
@@ -64,7 +65,7 @@ def store_embeddings(
 
     if points:
         client.upsert(
-            collection_name=COLLECTION_NAME_INGESTION,
+            collection_name=collection_name_ingestion,
             points=points
         )
 

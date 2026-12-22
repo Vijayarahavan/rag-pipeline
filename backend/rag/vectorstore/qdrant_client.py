@@ -14,8 +14,9 @@ client = QdrantClient(
 )
 
 # Collection names
-COLLECTION_NAME_INGESTION = os.getenv("COLLECTION_NAME_INGESTION")
-COLLECTION_NAME_RETRIEVAL = os.getenv("COLLECTION_NAME_RETRIEVAL")
+collection_name_ingestion = os.getenv("collection_name_ingestion")
+collection_name_retrieval= os.getenv("COLLECTION_NAME_RETRIEVAL")
+
 
 print("Connecting to Qdrant Server...")
 
