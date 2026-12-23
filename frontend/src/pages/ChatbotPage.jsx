@@ -33,11 +33,11 @@ function ChatbotPage() {
 
   const chatEndRef = useRef(null);
 
-useEffect(() => {
+  useEffect(() => {
   chatEndRef.current?.scrollIntoView({
     behavior: "smooth",
   });
-}, [messages, loading]);
+  }, [messages, loading]);
 
   // Send question to backend
   const sendMessage = async () => {

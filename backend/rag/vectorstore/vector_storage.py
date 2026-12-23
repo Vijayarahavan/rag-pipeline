@@ -3,10 +3,7 @@ from uuid import uuid5, NAMESPACE_DNS
 
 from qdrant_client.models import PointStruct, SparseVector
 
-from rag.vectorstore.qdrant_client import (
-    client,
-    collection_name_ingestion
-)
+from rag.vectorstore.qdrant_client import (client)
 
 
 def store_embeddings(

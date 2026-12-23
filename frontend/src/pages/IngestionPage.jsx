@@ -34,7 +34,7 @@ function IngestionPage() {
   // Upload document
   const uploadFiles = async (event) => {
     const file = event.target.files[0];
-
+    console.log(file)
     if (!file) return;
 
     setLoading(true);
