@@ -3,6 +3,7 @@ import os
 import shutil
 from pathlib import Path
 import logging
+from uuid import uuid4
 
 from sqlalchemy import desc
 from fastapi import APIRouter, UploadFile, File, Depends, HTTPException,status
@@ -17,6 +18,7 @@ from api.schemas.document_schema import DocumentResponse
 from qdrant_client.models import Filter
 from rag.vectorstore.qdrant_client import client
 from rag.ingestion_pipeline import main as run_ingestion
+from rag.vectorstore.collection_manager import switch_collection_alias
 
 # Logger configuration
 logger = logging.getLogger(__name__)
@@ -41,11 +43,9 @@ async def upload_document(file: UploadFile = File(...),db: Session = Depends(get
     # Validate file size
     MAX_FILE_SIZE = 50 * 1024 * 1024  # 50 MB * kb * byte
 
+
     if file.size is not None and file.size > MAX_FILE_SIZE:
-        raise HTTPException(
-            status_code=413,
-            detail="File size must not exceed 50 MB."
-        )
+        raise HTTPException(status_code=413,detail="File size must not exceed 50 MB.")
     
     #  Validate file extension
     allowed_extensions = {".pdf", ".doc", ".docx", ".txt"}
@@ -76,59 +76,112 @@ async def upload_document(file: UploadFile = File(...),db: Session = Depends(get
                 status_code=409,
                 detail=f"This document was already uploaded. Please try again after {hours} hours and {minutes} minutes."
             )
-    try:
-        file_path = os.path.join(UPLOAD_DIR, filename)
+        
+    # Final and temporary file paths
+    final_file_path = UPLOAD_DIR / filename
+    temp_file_path = UPLOAD_DIR / f"{Path(filename).stem}_{uuid4().hex}_tmp{extension}"
 
-        with open(file_path, "wb") as buffer:
+    try:
+        # Save uploaded file temporarily
+        with open(temp_file_path, "wb") as buffer:
             shutil.copyfileobj(file.file, buffer)
-        logger.info("Document saved successfully: %s", filename)
+
+        logger.info("Temporary file saved: %s", temp_file_path)
+
         if existing_document:
-            # Update the existing database record
-            existing_document.file_path = file_path
-            existing_document.updated_at = current_time
+           # Update the existing database record
+           document = existing_document
+           document.file_path = str(final_file_path)
 
         else:
             # Create a new database record
-            new_document = Document(filename=filename,file_path=file_path)
+            new_document = Document(filename=filename,file_path=str(final_file_path))
             db.add(new_document)
 
-        db.commit()
-        logger.info("Document saved in postgresql database: %s", filename)
         # Generate collection name from uploaded filename
         collection_name = Path(filename).stem.lower()
         collection_name = re.sub(r"[^a-z0-9_]+", "_", collection_name)
         collection_name = collection_name.strip("_")
 
-        # Delete existing points if the same document is uploaded again
-        if existing_document:
-            logger.info("Deleting old points...")
+        # Run document ingestion
+        try:
+            target_collection = run_ingestion(
+                str(temp_file_path),
+                collection_name)
 
-            client.delete(
-                collection_name=collection_name,
-                points_selector=Filter(must=[]),wait=True
+            if not target_collection:
+                raise HTTPException(
+                    status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+                    detail="Document ingestion failed. No collection was created."
+                )
+
+        except HTTPException:
+            raise
+
+        except Exception as e:
+            logger.exception("Document ingestion failed")
+
+            raise HTTPException(
+                status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+                detail="Document ingestion failed."
+            ) from e
+        logger.info("Ingestion completed in collection: %s",target_collection)
+
+        # Verify points in the target collection
+        collection_info = client.get_collection(target_collection)
+        points_count = collection_info.points_count
+
+        logger.info("Points stored in Qdrant: %s", points_count)
+
+        if points_count == 0:
+            raise HTTPException(
+                status_code=500,
+                detail="Document ingestion failed. No points found in Qdrant."
             )
 
-            logger.info("Old points deleted successfully")
-            logger.info("Points after deletion: %s", client.get_collection(collection_name).points_count)
-        logger.info("Ingestion started")
+        # Create or switch the logical collection alias
+        try:
+            switch_collection_alias(collection_name, target_collection)
 
-        # Run RAG ingestion pipeline
-        run_ingestion(file_path, collection_name)
-        logger.info("Ingestion completed")
+        except Exception as e:
+            logger.exception("Qdrant alias switching failed")
 
-        return {"message": "Document uploaded and ingestion completed successfully"}
+            raise HTTPException(
+                status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+                detail="Failed to create or switch Qdrant collection alias."
+            ) from e
 
+        logger.info("Qdrant alias switched successfully: %s",collection_name)
+
+        # Replace the old file with the new file
+        os.replace(temp_file_path, final_file_path)
+
+        logger.info("Final document file updated: %s", final_file_path)
+
+        # Commit PostgreSQL changes
+        db.commit()
+
+        logger.info("Document details committed to PostgreSQL successfully.")
+
+        return {"message": "Document uploaded and ingestion completed successfully."}
     except HTTPException:
         db.rollback()
         raise
 
     except Exception as e:
         db.rollback()
-        logger.exception("Document upload or ingestion failed")
+        logger.exception("Unexpected error during document upload")
 
-        raise HTTPException(status_code=500,detail="Document upload or ingestion failed.") from e
+        raise HTTPException(status_code=500,detail="An unexpected error occurred during document upload.") from e
 
     finally:
+        try:
+            # Remove temporary file if it still exists
+            if temp_file_path.exists():
+                temp_file_path.unlink()
+        except OSError:
+            logger.exception("Failed to remove temporary file: %s", temp_file_path)
+
         await file.close()
 
 

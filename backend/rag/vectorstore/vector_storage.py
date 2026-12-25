@@ -63,9 +63,10 @@ def store_embeddings(
     if points:
         client.upsert(
             collection_name=collection_name_ingestion,
-            points=points
+            points=points,
+            wait=True
         )
-
+        print(f"Stored {len(points)} {content_type} chunks in Qdrant.")
     print(f"Stored {len(points)} {content_type} chunks in Qdrant.")
 
 
