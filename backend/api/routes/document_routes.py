@@ -39,9 +39,9 @@ async def upload_document(file: UploadFile = File(...),db: Session = Depends(get
             detail="Invalid filename"
         )
     # Validate file size
-    MAX_FILE_SIZE = 50 * 1024 * 1024  # 50 MB
+    MAX_FILE_SIZE = 50 * 1024 * 1024  # 50 MB * kb * byte
 
-    if file.size is not None and file.size >= MAX_FILE_SIZE:
+    if file.size is not None and file.size > MAX_FILE_SIZE:
         raise HTTPException(
             status_code=413,
             detail="File size must not exceed 50 MB."
